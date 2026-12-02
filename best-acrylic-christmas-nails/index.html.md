@@ -3,7 +3,7 @@ title: "Christmas Nails 2026: 12 Festive Ideas, From One-Coat Easy to Full Nail 
 description: "Metallic French tips, chrome polka dots, tartan accents, velvet cat-eye, and fuzzy sweater nails. 12 Christmas manicures nail artists are doing this year."
 url: "https://nails.allwomenstalk.com/best-acrylic-christmas-nails/"
 category: "nails"
-last_updated: "2026-11-23"
+last_updated: "2026-12-02"
 ---
 
 # Christmas Nails 2026: 12 Festive Ideas, From One\-Coat Easy to Full Nail Art
@@ -69,6 +69,8 @@ Choose colors first. For example, use one burgundy, one pale pink and one gold. 
 ### 9. Velvet half cat-eye
 
 Rosemary’s approach in Allure puts the magnetic shimmer on one part of the nail. Ask for a diagonal split, a side-lit effect or a soft edge that fades into the base. Nail artist Hang Nguyen also describes mixing colors nail by nail. Pick a limited palette, then move a sample under a lamp so you can see how the boundary changes with the angle.
+
+For a warmer version of the effect, try [cocoa cat-eye nails](https://nails.allwomenstalk.com/cocoa-cat-eye-nails/).
 
 ### 10. Fuzzy sweater nails
 
