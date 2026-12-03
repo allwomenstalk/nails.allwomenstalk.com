@@ -3,7 +3,7 @@ title: "Cocoa Cat-Eye Nails: The Chocolate Manicure Replacing Red This Party Sea
 description: "Ask for a rich chocolate manicure with magnetic shimmer. Choose a halo, a mirror-like flash, or one of three party-ready variations."
 url: "https://nails.allwomenstalk.com/cocoa-cat-eye-nails/"
 category: "nails"
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 ---
 
 # Cocoa Cat\-Eye Nails: The Chocolate Manicure Replacing Red This Party Season
@@ -42,7 +42,7 @@ British Vogue recommends leaving gel cat-eye to a professional, noting that uncu
 
 **Half cat-eye.** [Allure’s winter nail report](https://www.allure.com/story/winter-nail-art-trends-2026) featured nail artist Rosemary’s combination of a magnetic finish and a solid polish in the same color family. Ask for two close shades of brown so the change in texture does most of the work. A sharp division gives the clearest effect. Keeping the colors close lets it read as one manicure across the room.
 
-**A design that appears as you turn your hand.** Nail artist Aja Walton showed Allure the technique behind a privacy-screen design. The shimmer is drawn to the center, then a design is painted in the base color. Look at it straight on and the pattern comes into view. In deep cocoa, try it on one nail with a fine check or a few small dots if you want something subtle.
+**A design that appears as you turn your hand.** Nail artist Aja Walton showed Allure the technique behind a privacy-screen design. The shimmer is drawn to the center, then a design is painted in the base color. Look at it straight on and the pattern comes into view. In deep cocoa, try it on one nail with a fine check or a few small dots if you want something subtle. See how [privacy-screen nails](https://nails.allwomenstalk.com/privacy-screen-nails/) use a dark, hand-painted motif that fades as you turn your hand.
 
 **A different shade on one nail.** Allure also profiled Hang Nguyen’s mix of winter shades. Cocoa with one burgundy nail feels like a small nod to the season. One of our [olive nail shades](https://nails.allwomenstalk.com/olive-nails/) makes the pairing earthier. Keeping the accent deep helps either color sit comfortably next to the brown.
 
