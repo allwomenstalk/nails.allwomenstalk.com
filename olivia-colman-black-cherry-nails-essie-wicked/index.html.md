@@ -16,7 +16,7 @@ Start with a base coat, then paint on two thin coats of Wicked, giving the first
 
 The look works on a short nail. A rounded or softly squared shape gives you plenty of room to see the color without adding length. If you’re taking a reference picture to a salon that uses a different polish line, ask to see a deep wine red with a cream finish. Judge it on a sample with two coats if one is available. A swatch can give you a clearer answer than the name on the bottle. [Essie’s Wicked shade reference](https://www.essie.com/nail-polish/enamel/reds/wicked), [Cosmopolitan’s look at Colman’s manicure](https://www.cosmopolitan.com/style-beauty/beauty/a74591808/olivia-colman-black-cherry-nails/)
 
-Shopping across brands? In a rack of dark reds, “burgundy” commonly points you toward wine tones, “merlot” often suggests a deep red wine, and “black cherry” is a useful way to ask for something that gets especially dark at the edges. The names overlap, as the coverage of Wicked shows. Put the swatches next to each other and decide whether you like the warmer red, the purpler wine or the almost-black effect. Look at the finish separately from the color.
+Shopping across brands? In a rack of dark reds, “burgundy” commonly points you toward wine tones, “merlot” often suggests a deep red wine, and “black cherry��� is a useful way to ask for something that gets especially dark at the edges. The names overlap, as the coverage of Wicked shows. Put the swatches next to each other and decide whether you like the warmer red, the purpler wine or the almost-black effect. Look at the finish separately from the color.
 
 ## Where it fits into December’s nail ideas
 
