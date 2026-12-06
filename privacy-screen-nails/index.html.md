@@ -3,7 +3,7 @@ title: "Privacy-Screen Nails: The Cat-Eye Trick That Hides Your Nail Art"
 description: "Privacy-screen nails use magnetic cat-eye gel to reveal a hidden print. Get the salon ask, gel layering steps and matte or glossy options."
 url: "https://nails.allwomenstalk.com/privacy-screen-nails/"
 category: "nails"
-last_updated: "2026-12-03"
+last_updated: "2026-12-06"
 ---
 
 # Privacy\-Screen Nails: The Cat\-Eye Trick That Hides Your Nail Art
@@ -61,6 +61,8 @@ Cat-eye polish sets up the changing reflection. The matching painted motif gives
 ### Does it work with regular nail polish?
 
 The tutorials for this effect use magnetic gel and layered gel paint. If you use conventional polish, expect the result to depend on how well you can reproduce the narrow reflection and the color match.
+
+For a pattern that stays visible as you turn your hand, try [polka-dot cat-eye nails](https://nails.allwomenstalk.com/polka-dot-cat-eye-nails/).
 
 ## Site Information
 
