@@ -1,12 +1,12 @@
 ---
-title: "Coachella Nail Art Inspos to Rock 🤘 This Year ..."
+title: "Coachella Nail Art Inspos to Rock This Year ..."
 description: "Tie Dye; Imagery; Swirls; Mixed; Themed"
 url: "https://nails.allwomenstalk.com/coachella-nail-art-inspos-to-rock-this-year/"
 category: "nails"
 last_updated: "2026-12-15"
 ---
 
-# Coachella Nail Art Inspos to Rock 🤘 This Year ...
+# Coachella Nail Art Inspos to Rock This Year ...
 
 Woohoo, Coachella is here and we couldn't be more excited! Well...the only thing that could be more exciting is deciding what nail art trend to rock while you're there, am I right? Right now we're loving the colourful nail art all over Instagram, so why not steal some serious nail art inspo to make your Coachella experience all that much better?! Keep scrolling for our top picks, all thanks to [refinery29](https://www.refinery29.com/en-us/2017/04/149931/coachella-nail-art-tie-dye)!
 

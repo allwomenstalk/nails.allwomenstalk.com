@@ -1,12 +1,12 @@
 ---
-title: "17 of Today's Heavenly Nail Inspo for Girls Obsessed 🤤 with Polish Art ..."
+title: "17 of Today's Heavenly Nail Inspo for Girls Obsessed with Polish Art ..."
 description: "@whatsupnails; @cndworld; @nailpromagazine; @yagala; @nailstyle_official"
 url: "https://nails.allwomenstalk.com/of-todays-heavenly-nail-inspo-for-girls-obsessed-with-polish-art/"
 category: "nails"
 last_updated: "2026-12-15"
 ---
 
-# 17 of Today's Heavenly Nail Inspo for Girls Obsessed 🤤 with Polish Art ...
+# 17 of Today's Heavenly Nail Inspo for Girls Obsessed with Polish Art ...
 
 Hey Gorgeous! Here are today's hottest nail inspo fresh off Instagram. And here's our special: Nail Hack of The Day:
 

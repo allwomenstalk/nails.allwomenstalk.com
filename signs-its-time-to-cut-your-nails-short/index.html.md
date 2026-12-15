@@ -1,5 +1,5 @@
 ---
-title: "7 Signs You Need to 🤔 Re-Think Your Nail Length ..."
+title: "7 Signs You Need to Re-Think Your Nail Length ..."
 description: "If You Keep Breaking Nails, They Might Be Too Long; Do You Have Trouble Texting without Mistakes?; Scratching Yourself Means You Should Cut Your Nails"
 url: "https://nails.allwomenstalk.com/signs-its-time-to-cut-your-nails-short/"
 category: "nails"

@@ -1,12 +1,12 @@
 ---
-title: "Quartz Nails That Are Totally Rocking 🤘 the Internet Right Now ⏰ ..."
+title: "Quartz Nails That Are Totally Rocking the Internet Right Now ..."
 description: "St8cy; Nails B Good; Stella Lala; So Hot Right Nail; Karin Craddock"
 url: "https://nails.allwomenstalk.com/quartz-nails-that-are-totally-rocking-the-internet-right-now/"
 category: "nails"
 last_updated: "2026-12-15"
 ---
 
-# Quartz Nails That Are Totally Rocking 🤘 the Internet Right Now ⏰ ...
+# Quartz Nails That Are Totally Rocking the Internet Right Now ...
 
 ‌﻿‌
 

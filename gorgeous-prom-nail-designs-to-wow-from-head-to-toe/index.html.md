@@ -1,12 +1,12 @@
 ---
-title: "Gorgeous Prom Nail Designs to Wow 🤗 from Head to Toe ..."
+title: "Gorgeous Prom Nail Designs to Wow from Head to Toe ..."
 description: "Glittery French; Color Transition; Coral Shock; French Shine; Light Burberry Design"
 url: "https://nails.allwomenstalk.com/gorgeous-prom-nail-designs-to-wow-from-head-to-toe/"
 category: "nails"
 last_updated: "2026-12-15"
 ---
 
-# Gorgeous Prom Nail Designs to Wow 🤗 from Head to Toe ...
+# Gorgeous Prom Nail Designs to Wow from Head to Toe ...
 
 Going to the prom is one of the highlights of your high school career. Never again will you get to experience the allure of a night of dancing followed by hours of after party fun. Naturally you're going to want to look your best when your date arrives to pick you up. You've got the dress, you've planned your hairstyle, and now it's time to get the most perfect nails ever. Every single idea on this list is an great option for your big night. With nails as gorgeous as these, this is definitely going to be a night you'll never forget.
 

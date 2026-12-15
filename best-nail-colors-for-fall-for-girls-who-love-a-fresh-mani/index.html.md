@@ -1,12 +1,12 @@
 ---
-title: "Best 🆒🆕 Nail Colors for Fall for Girls Who Love a Fresh Mani ..."
+title: "Best Nail Colors for Fall for Girls Who Love a Fresh Mani ..."
 description: "Aubergine 🍆; Lilac; Navy; Grey; Red, Red Wine 🍷"
 url: "https://nails.allwomenstalk.com/best-nail-colors-for-fall-for-girls-who-love-a-fresh-mani/"
 category: "nails"
 last_updated: "2026-12-15"
 ---
 
-# Best 🆒🆕 Nail Colors for Fall for Girls Who Love a Fresh Mani ...
+# Best Nail Colors for Fall for Girls Who Love a Fresh Mani ...
 
 It's fall! Time to put away the pale pinks and other pastels and hunt for the best new [nail colors](https://nails.allwomenstalk.com/unique-nail-colors-sure-to-get-attention/) for fall ... and your favorite jeans and sweaters, of course. Here are all of the hottest hues for fall 2016, ready for wearing right now.
 
