@@ -3,7 +3,7 @@ title: "Cocoa Cat-Eye Nails: The Chocolate Manicure Replacing Red This Party Sea
 description: "Ask for a rich chocolate manicure with magnetic shimmer. Choose a halo, a mirror-like flash, or one of three party-ready variations."
 url: "https://nails.allwomenstalk.com/cocoa-cat-eye-nails/"
 category: "nails"
-last_updated: "2026-12-03"
+last_updated: "2026-12-15"
 ---
 
 # Cocoa Cat\-Eye Nails: The Chocolate Manicure Replacing Red This Party Season

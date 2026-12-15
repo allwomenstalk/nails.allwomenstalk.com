@@ -3,7 +3,7 @@ title: "Polka-Dot Cat-Eye Nails: Ideas and How to Get Them"
 description: "See three ways to pair magnetic shimmer with polka dots, plus what to ask your nail tech and how to layer the gel design at home."
 url: "https://nails.allwomenstalk.com/polka-dot-cat-eye-nails/"
 category: "nails"
-last_updated: "2026-12-06"
+last_updated: "2026-12-15"
 ---
 
 # Polka\-Dot Cat\-Eye Nails: Ideas and How to Get Them

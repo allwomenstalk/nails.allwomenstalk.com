@@ -3,7 +3,7 @@ title: "7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collec
 description: "Mint Sprint; Slick Slate; Jade Jump; Fuzzy Fantasy; Celeb City"
 url: "https://nails.allwomenstalk.com/popular-nail-polishes-from-sally-hansen-you-should-have-in-your-collection/"
 category: "nails"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collection ...
@@ -58,14 +58,14 @@ While I love the look of a glitter top coat, I hate the hassle of removing it. I
 
 - [color riche le stylo smoky glistening garnet](https://nails.allwomenstalk.com/eclectic-nail-trends-to-try-this-summer/)
 - [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
-- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
-- [pure ice nail polish](https://nails.allwomenstalk.com/fall-for-new-pure-ice-fall-nail-colors/)
-- [essie terracotta nail polish](https://nails.allwomenstalk.com/show-stopping-shades-of-nail-polish-for-your-next-pedicure/)
-- [pastel french tips](https://nails.allwomenstalk.com/fabulous-french-tip-designs/)
 - [pedi colour](https://nails.allwomenstalk.com/magnificent-mani-pedi-color-pairings-to-make-you-smile/)
+- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
 - [Mani Mania: Best Nude Polishes for Fall ...](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
 - [bunty's jewelers](https://nails.allwomenstalk.com/top-nail-trends-for-fall/)
+- [essie terracotta nail polish](https://nails.allwomenstalk.com/show-stopping-shades-of-nail-polish-for-your-next-pedicure/)
+- [pastel french tips](https://nails.allwomenstalk.com/fabulous-french-tip-designs/)
 - [diy nails designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
+- [pure ice nail polish](https://nails.allwomenstalk.com/fall-for-new-pure-ice-fall-nail-colors/)
 - [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
 - [Top 7 Nail Polish Brands ...](https://allwomenstalk.com/top-7-nail-polish-brands/)
 
