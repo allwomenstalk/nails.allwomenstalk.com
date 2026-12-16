@@ -62,16 +62,16 @@ What are your personal best nail polish brands and is there a special color you 
 
 ## Related Posts
 
-- [celebrity nail polish](https://nails.allwomenstalk.com/gorgeous-celebrity-nail-polishes-to-try/)
-- [santa hat nails](https://nails.allwomenstalk.com/dessert-nail-art-tutorials-too-sweet-to-resist/)
-- [nail art decal](https://nails.allwomenstalk.com/best-nail-art-decals/)
 - [nifty nail reviews](https://nails.allwomenstalk.com/nifty-nail-polishes-i-cant-wait-to-wear/)
 - [valentines day nail colors](https://nails.allwomenstalk.com/flirty-and-fun-nail-polishes-for-valentines-day/)
+- [celebrity nail polish](https://nails.allwomenstalk.com/gorgeous-celebrity-nail-polishes-to-try/)
+- [chanel peridot nail polish](https://nails.allwomenstalk.com/statement-nail-polishes-for-every-collection/)
+- [metallic green nail polish](https://nails.allwomenstalk.com/magical-metallic-nail-polishes/)
 - [nail polish double colour](https://nails.allwomenstalk.com/on-trend-nail-polish-colors-for-spring/)
 - [nail polish that cracks when it dries](https://nails.allwomenstalk.com/best-crackle-nail-polishes/)
-- [metallic green nail polish](https://nails.allwomenstalk.com/magical-metallic-nail-polishes/)
-- [chanel peridot nail polish](https://nails.allwomenstalk.com/statement-nail-polishes-for-every-collection/)
 - [2013 nail designs](https://nails.allwomenstalk.com/top-nail-design-trends-for/)
+- [santa hat nails](https://nails.allwomenstalk.com/dessert-nail-art-tutorials-too-sweet-to-resist/)
+- [nail art decal](https://nails.allwomenstalk.com/best-nail-art-decals/)
 - [Top 7 Skin Care Brands I Love ...](https://skincare.allwomenstalk.com/top-skin-care-brands-i-love/)
 - [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
 

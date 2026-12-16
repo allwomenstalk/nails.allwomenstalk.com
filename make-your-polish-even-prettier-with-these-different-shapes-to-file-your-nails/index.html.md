@@ -56,16 +56,16 @@ These are 7 nail shapes that can make your polish even prettier. Which one do yo
 
 ## Related Posts
 
-- [sparkly white toe nails](https://nails.allwomenstalk.com/rock-those-sandals-with-one-of-these-jaw-dropping-toe-nail-art-designs/)
-- [white nails with blue rhinestones](https://nails.allwomenstalk.com/bling-bling-sparkling-ideas-for-using-rhinestones-on-your-nails/)
-- [one color nail inspo](https://nails.allwomenstalk.com/awesome-reasons-to-try-neon-nail-art/)
-- [arrow nail art](https://nails.allwomenstalk.com/hunger-games-fans-unite-of-the-coolest-nail-art-deisgns-ever/)
 - [loreal color riche le stylo smoky shadow amber rus...](https://nails.allwomenstalk.com/summery-nail-polish-colors-for-the-season/)
+- [white nails with blue rhinestones](https://nails.allwomenstalk.com/bling-bling-sparkling-ideas-for-using-rhinestones-on-your-nails/)
+- [jamaican nail design ideas](https://nails.allwomenstalk.com/wait-until-you-see-these-outstanding-ways-to-do-geometric-nail-art/)
+- [summer easy nail art](https://nails.allwomenstalk.com/summer-gets-even-hotter-with-these-nail-art-ideas/)
+- [one color nail inspo](https://nails.allwomenstalk.com/awesome-reasons-to-try-neon-nail-art/)
+- [rainbow nails](https://nails.allwomenstalk.com/awesome-beach-themed-nail-art-ideas-to-make-your-summer-rock/)
 - [lilac short nail designs](https://nails.allwomenstalk.com/got-short-nails-here-are-the-nail-art-designs-youll-love/)
 - [dragon ball nail art](https://nails.allwomenstalk.com/the-best-dragon-nail-art-designs-in-the-whole-world/)
-- [summer easy nail art](https://nails.allwomenstalk.com/summer-gets-even-hotter-with-these-nail-art-ideas/)
-- [rainbow nails](https://nails.allwomenstalk.com/awesome-beach-themed-nail-art-ideas-to-make-your-summer-rock/)
-- [jamaican nail design ideas](https://nails.allwomenstalk.com/wait-until-you-see-these-outstanding-ways-to-do-geometric-nail-art/)
+- [arrow nail art](https://nails.allwomenstalk.com/hunger-games-fans-unite-of-the-coolest-nail-art-deisgns-ever/)
+- [sparkly white toe nails](https://nails.allwomenstalk.com/rock-those-sandals-with-one-of-these-jaw-dropping-toe-nail-art-designs/)
 - [8 Neat Ways to Decorate Your Nails ...](https://makeup.allwomenstalk.com/8-neat-ways-to-decorate-your-nails/)
 - [8 DIY Nail Art Techniques to Try ...](https://makeup.allwomenstalk.com/diy-nail-art-techniques-to-try/)
 

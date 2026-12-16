@@ -42,16 +42,16 @@ Zooey Deschanel should just be crowned the queen of the manicure runway. What ar
 
 ## Related Posts
 
+- [spring inspired nails](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
+- [trendy nail colours](https://nails.allwomenstalk.com/trendy-nail-polish-colors-you-absolutely-must-try-now/)
+- [punk rock nail designs](https://nails.allwomenstalk.com/grungy-nail-designs-that-are-too-hot-to-handle/)
+- [edgy rock nails](https://nails.allwomenstalk.com/edgy-manicures-to-rock-on-your-first-date/)
 - [i love me nails](https://nails.allwomenstalk.com/quirky-nail-designs-you-will-love/)
 - [what is the best top coat for acrylic nails](https://nails.allwomenstalk.com/best-top-coats-to-top-off-your-marvelous-mani/)
-- [spring inspired nails](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
-- [punk rock nail designs](https://nails.allwomenstalk.com/grungy-nail-designs-that-are-too-hot-to-handle/)
-- [trendy nail colours](https://nails.allwomenstalk.com/trendy-nail-polish-colors-you-absolutely-must-try-now/)
-- [edgy rock nails](https://nails.allwomenstalk.com/edgy-manicures-to-rock-on-your-first-date/)
-- [greyish purple nails](https://nails.allwomenstalk.com/nail-color-combinations-that-look-divine/)
+- [fresh nail designs](https://nails.allwomenstalk.com/fresh-nail-tutorials-for-easter/)
 - [cheapest nail polish brands](https://nails.allwomenstalk.com/bargain-nail-polish-brands-to-try-out/)
 - [trendy nail designs for short nails](https://nails.allwomenstalk.com/trendy-nail-designs-for-short-nails/)
-- [fresh nail designs](https://nails.allwomenstalk.com/fresh-nail-tutorials-for-easter/)
+- [greyish purple nails](https://nails.allwomenstalk.com/nail-color-combinations-that-look-divine/)
 - [9 Awesome Nail Art Trends ...](https://makeup.allwomenstalk.com/awesome-nail-art-trends/)
 - [7 Best Nail Art Decals ...](https://nails.allwomenstalk.com/best-nail-art-decals/)
 

@@ -146,16 +146,16 @@ See which 30 nail polishes made the cut to be part of the list. ...
 
 ## Related Posts
 
-- [christmas confetti nail polish](https://nails.allwomenstalk.com/best-acrylic-christmas-nails/)
-- [beach summer toe nails](https://nails.allwomenstalk.com/best-beach-summer-toe-nails/)
-- [neon green nails](https://nails.allwomenstalk.com/best-green-nails/)
-- [party nails avon](https://nails.allwomenstalk.com/best-avon-nails/)
-- [perfect posture essie](https://nails.allwomenstalk.com/best-nails-etc/)
 - [visual kei nails](https://nails.allwomenstalk.com/best-sharp-nails/)
-- [intitle:best "gel nail polish"](https://nails.allwomenstalk.com/best-fancy-nails/)
-- [nails design](https://nails.allwomenstalk.com/best-nails-design/)
-- [site:allwomenstalk.com](https://nails.allwomenstalk.com/best-mod-nails/)
 - [fancy nails](https://nails.allwomenstalk.com/best-pretty-nails/)
+- [beach summer toe nails](https://nails.allwomenstalk.com/best-beach-summer-toe-nails/)
+- [site:allwomenstalk.com](https://nails.allwomenstalk.com/best-mod-nails/)
+- [nails design](https://nails.allwomenstalk.com/best-nails-design/)
+- [christmas confetti nail polish](https://nails.allwomenstalk.com/best-acrylic-christmas-nails/)
+- [party nails avon](https://nails.allwomenstalk.com/best-avon-nails/)
+- [neon green nails](https://nails.allwomenstalk.com/best-green-nails/)
+- [intitle:best "gel nail polish"](https://nails.allwomenstalk.com/best-fancy-nails/)
+- [perfect posture essie](https://nails.allwomenstalk.com/best-nails-etc/)
 - [8 Totally Chic Nail Colors to Try for Winter ...](https://makeup.allwomenstalk.com/totally-chic-nail-colors-to-try-for-winter/)
 - [8 Sexiest Nail Polish ...](https://allwomenstalk.com/8-sexiest-nail-polish/)
 

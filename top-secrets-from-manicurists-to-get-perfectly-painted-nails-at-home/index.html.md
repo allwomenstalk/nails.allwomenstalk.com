@@ -43,15 +43,15 @@ I've gotten into the bad habit where I don't like the look of my natural nails! 
 ## Related Posts
 
 - [shelac](https://nails.allwomenstalk.com/pros-and-cons-of-a-cnd-shellac-manicure/)
-- [mascara nails](https://nails.allwomenstalk.com/nail-masks-for-healthy-nails/)
 - [velociraptor acrylic nails](https://nails.allwomenstalk.com/nail-mistakes-to-avoid/)
 - [latina toes](https://beauty.allwomenstalk.com/nail-and-skin-tips-for-fabulous-feet/)
 - [good looking nails](https://nails.allwomenstalk.com/best-tips-for-classy-nails/)
 - [really pretty nails](https://nails.allwomenstalk.com/the-best-care-tips-for-beautiful-nails/)
-- [tips for healthy nails](https://nails.allwomenstalk.com/tips-for-healthy-nails/)
 - [is there an alternative to acrylic nails](https://nails.allwomenstalk.com/alternatives-to-acrylic-nails/)
-- [strong healthy nails](https://nails.allwomenstalk.com/how-to-make-your-nails-strong-and-healthy/)
 - [different color blue nails](https://nails.allwomenstalk.com/easy-nail-care-tips/)
+- [tips for healthy nails](https://nails.allwomenstalk.com/tips-for-healthy-nails/)
+- [strong healthy nails](https://nails.allwomenstalk.com/how-to-make-your-nails-strong-and-healthy/)
+- [mascara nails](https://nails.allwomenstalk.com/nail-masks-for-healthy-nails/)
 - [Manicure ...](https://allwomenstalk.com/manicure/)
 - [Pedicure Tips ...](https://allwomenstalk.com/pedicure-tips/)
 
