@@ -32,12 +32,20 @@ What does make a difference is the formula and how you apply it. We picked seven
 
 ### 1. Essie Nail Polish: best overall
 
+![Product photo of Essie Nail Polish in Ballet Slippers](https://img.allw.mn/uploads/essie-nail-polish-ballet-slippers-1797424155295_840x840.jpg)
+
+[Shop Essie Nail Polish in Ballet Slippers](https://www.essie.com/nail-polish/enamel/pinks/ballet-slippers)
+
 Essie has hundreds of shades, from barely-there pinks to deep reds, and the formula goes on evenly in two coats. Essie says the formula is vegan and 8-free. A 0.46 oz bottle was $10.47 at Walmart when we checked.
 
 **Good for:** anyone who wants a huge shade range and a reliable formula.
 **Keep in mind:** use a top coat, or it can chip within a few days.
 
 ### 2. OPI Nail Lacquer: best salon classic
+
+![Product photo of OPI Nail Lacquer in Big Apple Red](https://img.allw.mn/uploads/opi-nail-lacquer-big-apple-red-1797424110559_678x840.jpg)
+
+[Shop OPI Nail Lacquer in Big Apple Red](https://www.opi.com/products/nail-lacquer-big-apple-red)
 
 OPI is the polish most nail salons stock, and its shade names are half the fun. OPI says it wears for up to 7 days. A 0.5 oz bottle lists at $11.99 at Ulta.
 
@@ -46,12 +54,20 @@ OPI is the polish most nail salons stock, and its shade names are half the fun. 
 
 ### 3. Sally Hansen Miracle Gel: best gel look without a lamp
 
+![Product photo of Sally Hansen Miracle Gel in Dig Fig](https://img.allw.mn/uploads/sally-hansen-miracle-gel-dig-fig-1797424110631_840x840.jpg)
+
+[Shop Sally Hansen Miracle Gel in Dig Fig](https://www.walmart.com/ip/37240658)
+
 Miracle Gel is a two-step system: color, then the Miracle Gel top coat. It gives a thick, glossy, gel-like finish with no UV lamp, and Sally Hansen says it lasts up to 8 days. A 0.5 oz bottle was $9.24 at Walmart.
 
 **Good for:** people who like the gel look but not the lamp or the soak-off.
 **Keep in mind:** you need the matching top coat to get the full wear time.
 
 ### 4. Olive & June Long Lasting Nail Polish: best "clean" formula
+
+![Product photo of Olive & June Long Lasting Nail Polish in CV](https://img.allw.mn/uploads/olive-and-june-long-lasting-nail-polish-cv-1797424110579_840x840.jpg)
+
+[Shop Olive & June Long Lasting Nail Polish in CV](https://oliveandjune.com/products/cv)
 
 Olive & June's polish is 15-free, vegan and cruelty-free, and the shades are designed to look good together. A 0.46 oz bottle was $9.97 at Walmart.
 
@@ -60,6 +76,10 @@ Olive & June's polish is 15-free, vegan and cruelty-free, and the shades are des
 
 ### 5. Sally Hansen Insta-Dri: best quick-dry
 
+![Product photo of Sally Hansen Insta-Dri in Rapid Red](https://img.allw.mn/uploads/sally-hansen-insta-dri-rapid-red-1797424110766_840x840.jpg)
+
+[Shop Sally Hansen Insta-Dri in Rapid Red](https://www.walmart.com/ip/898152927)
+
 Insta-Dri is made to dry fast, and it goes on in one coat for many shades thanks to its wide brush. It comes in a smaller 0.31 oz bottle and is usually among the cheapest polishes on the shelf.
 
 **Good for:** painting your nails right before you head out.
@@ -67,12 +87,20 @@ Insta-Dri is made to dry fast, and it goes on in one coat for many shades thanks
 
 ### 6. wet n wild Wild Shine: best budget buy
 
+![Product photo of wet n wild Wild Shine Nail Color in Red Red](https://img.allw.mn/uploads/wet-n-wild-wild-shine-nail-color-red-red-1797424111880_840x840.jpg)
+
+[Shop wet n wild Wild Shine Nail Color in Red Red](https://www.walmart.com/ip/43830696)
+
 Wild Shine is one of the cheapest polishes you can buy and comes in a long list of shades. It is a good way to try a trend color without committing to a $10 bottle.
 
 **Good for:** experimenting with bold colors.
 **Keep in mind:** expect to need two or three coats on lighter shades.
 
 ### 7. Zoya Nail Polish: best for sensitive nails
+
+![Product photo of Zoya Nail Polish in Sooki](https://img.allw.mn/uploads/zoya-nail-polish-sooki-1797424155372_400x400.jpg)
+
+[Shop Zoya Nail Polish in Sooki](https://zoya.artofbeauty.com/content/item/nail-polish-zoya-nail-polish-sooki-zp552.html?col=22301)
 
 Zoya was one of the first brands to make "free-from" polish mainstream, and it is popular with people who react to harsher formulas. It costs a little more than drugstore brands but stays well under $50.
 
