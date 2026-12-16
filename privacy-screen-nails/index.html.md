@@ -3,7 +3,7 @@ title: "Privacy-Screen Nails: The Cat-Eye Trick That Hides Your Nail Art"
 description: "Privacy-screen nails use magnetic cat-eye gel to reveal a hidden print. Get the salon ask, gel layering steps and matte or glossy options."
 url: "https://nails.allwomenstalk.com/privacy-screen-nails/"
 category: "nails"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Privacy\-Screen Nails: The Cat\-Eye Trick That Hides Your Nail Art
