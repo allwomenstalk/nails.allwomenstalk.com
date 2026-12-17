@@ -3,7 +3,7 @@ title: "The Best Affordable Nail Polish"
 description: "You don't need to spend $50 on nail polish. These seven drugstore picks from Essie, OPI, Sally Hansen and more cost about $10 a bottle and last."
 url: "https://nails.allwomenstalk.com/cute-and-affordable-nail-polish-options/"
 category: "nails"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # The Best Affordable Nail Polish
@@ -137,15 +137,15 @@ It means the brand leaves out a set list of ingredients, such as formaldehyde, t
 
 ## Related Posts
 
+- [nail polish double colour](https://nails.allwomenstalk.com/pretty-nail-polish-color-combinations-to-try/)
 - [christmas nail polish](https://nails.allwomenstalk.com/best-nail-polish-colours-for-the-holidays-this-year/)
 - [celebrities nail designs](https://nails.allwomenstalk.com/trendsetting-celebrities-who-are-known-for-their-nail-art-obsession/)
+- [manicure tutorials](https://nails.allwomenstalk.com/stylish-youtube-manicure-tutorials-to-watch-for-date-night/)
+- [no design nails](https://nails.allwomenstalk.com/easy-nail-designs-and-art-for-amateurs/)
+- [glitter french tip pedicure](https://nails.allwomenstalk.com/tempting-french-manicure-variations-to-try-today/)
 - [nail fun facts](https://nails.allwomenstalk.com/fun-facts-about-nail-polish-brands-you-should-know/)
 - [loreal paris le stylo infinite sky](https://nails.allwomenstalk.com/of-the-prettiest-nail-colors-by-essie/)
 - [sephora nail decals](https://nails.allwomenstalk.com/nail-stickers-for-a-fun-and-flirty-manicure/)
-- [manicure tutorials](https://nails.allwomenstalk.com/stylish-youtube-manicure-tutorials-to-watch-for-date-night/)
-- [nail polish double colour](https://nails.allwomenstalk.com/pretty-nail-polish-color-combinations-to-try/)
-- [no design nails](https://nails.allwomenstalk.com/easy-nail-designs-and-art-for-amateurs/)
-- [glitter french tip pedicure](https://nails.allwomenstalk.com/tempting-french-manicure-variations-to-try-today/)
 - [glitter pink nail designs](https://nails.allwomenstalk.com/pretty-pink-nail-designs-you-will-fawn-over/)
 - [10+ Most Fashionable Nail Polishes ...](https://allwomenstalk.com/most-fashionable-nail-polishes-top-7/)
 - [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)

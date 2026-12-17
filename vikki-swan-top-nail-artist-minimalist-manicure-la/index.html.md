@@ -3,7 +3,7 @@ title: "Vikki Swan - The Nail Artist Redefining Global Beauty Standards from Her
 description: "In the nail industry , where attention to detail and flawless shapes are highly valued , the name Victoriia Lebedinskaia — Vikki Swan — is well known to many…"
 url: "https://nails.allwomenstalk.com/vikki-swan-top-nail-artist-minimalist-manicure-la/"
 category: "nails"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Vikki Swan \- The Nail Artist Redefining Global Beauty Standards from Her LA Studio …

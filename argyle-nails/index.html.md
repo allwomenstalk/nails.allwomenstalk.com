@@ -3,7 +3,7 @@ title: "Argyle Nails: Eight Sweater-Inspired Manicure Ideas"
 description: "Argyle nail ideas with diamonds and fine diagonal lines, from pale-blue accents to French tips, plus short-nail choices and salon questions."
 url: "https://nails.allwomenstalk.com/argyle-nails/"
 category: "nails"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Argyle Nails: Eight Sweater\-Inspired Manicure Ideas
