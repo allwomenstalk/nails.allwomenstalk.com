@@ -3,7 +3,7 @@ title: "Engagement Nails: 15 Manicure Ideas for Proposal Season (and How to Matc
 description: "Think a holiday proposal is coming? The engagement nails to book: milky white, micro French, chrome, glazed, plus which nail shape flatters your ring."
 url: "https://nails.allwomenstalk.com/engagement-nails/"
 category: "nails"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Engagement Nails: 15 Manicure Ideas for Proposal Season \(and How to Match Your Ring\)

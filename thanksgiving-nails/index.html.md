@@ -3,7 +3,7 @@ title: "Thanksgiving Nails: Twelve Chic Colors and Simple Designs"
 description: "Twelve Thanksgiving manicure ideas, from chocolate and burgundy to French tips, cat-eye, plaid and dots, grouped by effort."
 url: "https://nails.allwomenstalk.com/thanksgiving-nails/"
 category: "nails"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Thanksgiving Nails: Twelve Chic Colors and Simple Designs

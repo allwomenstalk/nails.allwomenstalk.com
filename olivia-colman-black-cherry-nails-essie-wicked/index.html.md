@@ -3,7 +3,7 @@ title: "Olivia Colman’s Black-Cherry Nails Are One Bottle Away"
 description: "Manicurist Robbie Tomkins used Essie Wicked for Colman’s Gotham Awards manicure. Here’s where the shade fits among December’s nail ideas."
 url: "https://nails.allwomenstalk.com/olivia-colman-black-cherry-nails-essie-wicked/"
 category: "nails"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Olivia Colman’s Black\-Cherry Nails Are One Bottle Away

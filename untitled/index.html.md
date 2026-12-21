@@ -3,7 +3,7 @@ title: "Penhaligon’s has reimagined home scents, and the result is..."
 description: "A Scented Journey of Elegance: Discover Penhaligon’s Reimagined Home Collection"
 url: "https://nails.allwomenstalk.com/untitled/"
 category: "nails"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Penhaligon’s has reimagined home scents, and the result is...
