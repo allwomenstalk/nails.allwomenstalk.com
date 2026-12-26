@@ -1,12 +1,12 @@
 ---
-title: "Head Back to School with These Wicked DIY Nail Designs ..."
-description: "Blue & Green Plaid Nail Art; Apple, Ruler and Pencil Nail Art; Nerdy Science Nail Art; Ultimate School Nail Art Guide; Cheerleader Inspired Nail Art"
+title: "Head Back to School with These Wicked DIY Nail Designs"
+description: "With those cool autumn days sneaking up on us, now is the perfect time to rock some awesome nail designs for the back to school season!"
 url: "https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Head Back to School with These Wicked DIY Nail Designs ...
+# Head Back to School with These Wicked DIY Nail Designs
 
 With those cool autumn days sneaking up on us, now is the perfect time to rock some awesome nail designs for the back to school season! I have no shame in admitting that I really love being in the classroom; from getting the chance to reminisce with friends on my summer in the sun to catching up on the latest fashion trends, there are so many perks to being back on campus that it's hard to keep track of them all. As a self-proclaimed nail aficionado, my favorite part about heading back is getting inspiration for cute manicures and pedicures. I love the fact that these fabulous nail designs for the back to school season are so easy to copy.
 
@@ -42,18 +42,18 @@ I can't wait for this cool season to take flight. Are you ready to be inspired b
 
 ## Related Posts
 
+- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
+- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
+- [Mani Mania: Best Nude Polishes for Fall](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
+- [pinterest halloween gifts](https://nails.allwomenstalk.com/spooky-halloween-nail-ideas-from-pinterest-to-try/)
+- [freddy krueger nails](https://nails.allwomenstalk.com/halloween-nail-art-tutorials-you-will-love/)
 - [disney nail art designs](https://nails.allwomenstalk.com/disney-inspired-nail-designs-that-are-totally-charming/)
 - [nail polish 2014](https://nails.allwomenstalk.com/top-nail-polishes-of/)
-- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
-- [trending holiday nail colors](https://nails.allwomenstalk.com/nail-polish-colors-for-the-holidays/)
-- [pinterest halloween gifts](https://nails.allwomenstalk.com/spooky-halloween-nail-ideas-from-pinterest-to-try/)
-- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
-- [freddy krueger nails](https://nails.allwomenstalk.com/halloween-nail-art-tutorials-you-will-love/)
 - [best nail artists](https://nails.allwomenstalk.com/nail-artists-to-follow-in-instagram/)
-- [Mani Mania: Best Nude Polishes for Fall ...](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
+- [trending holiday nail colors](https://nails.allwomenstalk.com/nail-polish-colors-for-the-holidays/)
 - [new nails](https://nails.allwomenstalk.com/awesome-new-years-eve-nail-art-designs-to-help-you-ring-it-in/)
-- [Nail Art Tutorials for the Festive Season ...](https://nails.allwomenstalk.com/fabulously-festive-nail-art-tutorials/)
-- [These 32 Black and White Nail Art Patterns Will Ro...](https://nails.allwomenstalk.com/these-black-and-white-nail-art-patterns-will-rock-your-world/)
+- [Nail Art Tutorials for the Festive Season](https://nails.allwomenstalk.com/fabulously-festive-nail-art-tutorials/)
+- [These 32 Black and White Nail Art Patterns Will Rock Your World](https://nails.allwomenstalk.com/these-black-and-white-nail-art-patterns-will-rock-your-world/)
 
 ## Site Information
 

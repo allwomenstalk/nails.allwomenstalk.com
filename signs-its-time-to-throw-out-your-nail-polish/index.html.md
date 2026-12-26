@@ -1,12 +1,12 @@
 ---
-title: "Signs It's Time to Throw out Your Nail Polish ..."
-description: "It Won't Blend; It's Crumbly; The Bottle Won't Open; Polish You Keep \"Just Because\"; Glitter Polish That's \"Globby\""
+title: "Signs It's Time to Throw out Your Nail Polish"
+description: "You can't keep your favorite nail polishes forever. Sometimes, you have to bite the bullet and throw them out."
 url: "https://nails.allwomenstalk.com/signs-its-time-to-throw-out-your-nail-polish/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Signs It's Time to Throw out Your Nail Polish ...
+# Signs It's Time to Throw out Your Nail Polish
 
 You can't keep your favorite nail polishes forever. Sometimes, you have to bite the bullet and throw them out. According to [Bustle](https://www.bustle.com/articles/133797-7-signs-its-time-to-throw-away-your-nail-polish), here are a few signs that it's time to throw out your nail polish:
 
@@ -47,18 +47,18 @@ What color nail polish are you currently wearing?
 
 ## Related Posts
 
-- [dark nail cuticles](https://skincare.allwomenstalk.com/these-things-are-damaging-your-cuticles/)
-- [what does nails tell about your health](https://nails.allwomenstalk.com/things-your-fingernails-can-tell-you-about-your-health/)
-- [how to make dots on nails without dotting tool](https://nails.allwomenstalk.com/how-to-make-your-own-nail-dotting-tool-with-household-items/)
-- [nails growth tips](https://nails.allwomenstalk.com/tips-to-growing-long-nails-fast/)
-- [manicure tools](https://nails.allwomenstalk.com/dont-give-yourself-a-manicure-without-these-tools/)
-- [long exotic nails](https://nails.allwomenstalk.com/how-to-create-a-stella-mccartney-inspired-marble-manicure/)
-- [marbling nail polish](https://nails.allwomenstalk.com/tutorials-thatll-teach-you-how-to-make-marble-nail-art/)
-- [at home gel polish peels off](https://nails.allwomenstalk.com/heres-how-to-use-peel-off-nail-polish-the-right-way/)
 - [dip nail shape](https://nails.allwomenstalk.com/what-does-your-nail-shape-say-about-you/)
+- [dark nail cuticles](https://skincare.allwomenstalk.com/these-things-are-damaging-your-cuticles/)
+- [manicure tools](https://nails.allwomenstalk.com/dont-give-yourself-a-manicure-without-these-tools/)
+- [what does nails tell about your health](https://nails.allwomenstalk.com/things-your-fingernails-can-tell-you-about-your-health/)
+- [marbling nail polish](https://nails.allwomenstalk.com/tutorials-thatll-teach-you-how-to-make-marble-nail-art/)
 - [how do i clean under my nails](https://nails.allwomenstalk.com/how-to-clean-underneath-your-nails/)
+- [nails growth tips](https://nails.allwomenstalk.com/tips-to-growing-long-nails-fast/)
+- [at home gel polish peels off](https://nails.allwomenstalk.com/heres-how-to-use-peel-off-nail-polish-the-right-way/)
+- [long exotic nails](https://nails.allwomenstalk.com/how-to-create-a-stella-mccartney-inspired-marble-manicure/)
+- [how to make dots on nails without dotting tool](https://nails.allwomenstalk.com/how-to-make-your-own-nail-dotting-tool-with-household-items/)
 - [In a Nail Polishing Rut?](https://allwomenstalk.com/in-a-nail-polishing-rut/)
-- [Why It's Time to Consider Dollar Store Make-up ...](https://makeup.allwomenstalk.com/reasons-to-try-dollar-store-make-up/)
+- [Why It's Time to Consider Dollar Store Make-up](https://makeup.allwomenstalk.com/reasons-to-try-dollar-store-make-up/)
 
 ## Site Information
 

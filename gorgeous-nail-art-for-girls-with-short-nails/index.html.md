@@ -1,12 +1,12 @@
 ---
-title: "Gorgeous Nail Art for Girls with Short Nails ..."
-description: "Matte Black Flowers; Minty Waves; Polka Dots; Panda; Gold Nail Stamp"
+title: "Gorgeous Nail Art for Girls with Short Nails"
+description: "Even though most nail art tutorials feature long nails, it doesn't mean girls with short nails can't rock some stylish nail art!"
 url: "https://nails.allwomenstalk.com/gorgeous-nail-art-for-girls-with-short-nails/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# Gorgeous Nail Art for Girls with Short Nails ...
+# Gorgeous Nail Art for Girls with Short Nails
 
 Even though most nail art tutorials feature long nails, it doesn't mean girls with [short nails](https://nails.allwomenstalk.com/dynamic-looks-for-short-nails/) can't rock some stylish nail art! You might see girls with super long nails on IG but in real life, it's just not functional. We're here to show you that just because you have short nails it doesn't mean you have to miss out on nail art! Take a look at some incredible nail art ideas for those of us who like to keep our nails short and sweet.
 
@@ -17,6 +17,8 @@ Even though most nail art tutorials feature long nails, it doesn't mean girls wi
 If you're not a fan of bright colors, paint your nails a neutral color and top it off with matte black florals. It's feminine but with a little edge!
 
 ## 2. Minty Waves
+
+[View on Instagram](https://www.instagram.com/p/CKJiugrM6am/)
 
 Get wavy and paint some accent nails with mint colors. Nail stencils make it easy to add some unique touches without having to use a bunch of tools.
 
@@ -74,16 +76,16 @@ What do you think about nail art on short nails-yay or nay? Let us know in the c
 
 - [nail imspo](https://nails.allwomenstalk.com/best-nail-inspo-for-these-holidays/)
 - [best nail color for january](https://nails.allwomenstalk.com/sensational-neutral-nail-colors-for-winter/)
-- [weird nail trends](https://nails.allwomenstalk.com/nail-trends-skyrocketing-in-popularity-this-year/)
-- [summer nail polishes](https://nails.allwomenstalk.com/summer-nail-polishes-to-have-you-rocking-the-season-like-a-boss/)
 - [pink nails with black dots](https://nails.allwomenstalk.com/nude-nail-art-inspirations-for-girls-glamming-up-basic/)
-- [rocking nails](https://nails.allwomenstalk.com/quartz-nails-that-are-totally-rocking-the-internet-right-now/)
 - [coachella nails](https://nails.allwomenstalk.com/coachella-nail-art-inspos-to-rock-this-year/)
-- [neutral nail polish color](https://nails.allwomenstalk.com/neutral-nail-colors-thatll-help-you-make-a-statement-while-remaining-professional/)
 - [wine colour nail art](https://nails.allwomenstalk.com/nail-art-inspos-for-girls-wanting-to-class-up-their-short-nails/)
 - [prom nails natural](https://nails.allwomenstalk.com/gorgeous-prom-nail-designs-to-wow-from-head-to-toe/)
-- [New Year's Eve Nail Art for Girls Who Want to Star...](https://nails.allwomenstalk.com/awesome-new-years-eve-nail-art-designs-to-help-you-ring-it-in/)
-- [Got Short Nails? Here Are the Nail Art Designs You...](https://nails.allwomenstalk.com/got-short-nails-here-are-the-nail-art-designs-youll-love/)
+- [weird nail trends](https://nails.allwomenstalk.com/nail-trends-skyrocketing-in-popularity-this-year/)
+- [neutral nail polish color](https://nails.allwomenstalk.com/neutral-nail-colors-thatll-help-you-make-a-statement-while-remaining-professional/)
+- [summer nail polishes](https://nails.allwomenstalk.com/summer-nail-polishes-to-have-you-rocking-the-season-like-a-boss/)
+- [rocking nails](https://nails.allwomenstalk.com/quartz-nails-that-are-totally-rocking-the-internet-right-now/)
+- [New Year's Eve Nail Art for Girls Who Want to Start the Year with Style](https://nails.allwomenstalk.com/awesome-new-years-eve-nail-art-designs-to-help-you-ring-it-in/)
+- [Got Short Nails? Here Are the Nail Art Designs You'll Love](https://nails.allwomenstalk.com/got-short-nails-here-are-the-nail-art-designs-youll-love/)
 
 ## Site Information
 

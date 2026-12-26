@@ -1,12 +1,12 @@
 ---
-title: "7 Pieces of Nail Art You Can Create with a Sharpie ..."
-description: "White Patte Nails; Purple Watercolor Nails; Polka Dots and Chalkboard Nails; Watercolor Nails; Rainbow Watercolor Nails"
+title: "7 Pieces of Nail Art You Can Create with a Sharpie"
+description: "If you don't have any pretty nail polish around, then you can swap them out for a Sharpie."
 url: "https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Pieces of Nail Art You Can Create with a Sharpie ...
+# 7 Pieces of Nail Art You Can Create with a Sharpie
 
 If you don't have any pretty nail polish around, then you can swap them out for a Sharpie. As long as you have white polish to use as a base, you can create anything! If you're interested in creating watercolor nails or nails with miniature designs, here are a few pieces of nail art that you should think about making with a Sharpie:
 
@@ -44,16 +44,16 @@ If you follow the advice in this tutorial, then you'll have nails everyone will 
 
 - [basketball toenails](https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/)
 - [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
-- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
-- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
 - [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
 - [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
 - [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
 - [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
-- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
+- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
 - [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
-- [7 Best Blogs on Nail Art ...](https://allwomenstalk.com/best-blogs-on-nail-art/)
-- [7 Superb Tips on Doing Nail Art for Clumsy Hands ....](https://nails.allwomenstalk.com/superb-tips-on-doing-nail-art-for-clumsy-hands/)
+- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
+- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
+- [7 Best Blogs on Nail Art](https://allwomenstalk.com/best-blogs-on-nail-art/)
+- [7 Superb Tips on Doing Nail Art for Clumsy Hands](https://nails.allwomenstalk.com/superb-tips-on-doing-nail-art-for-clumsy-hands/)
 
 ## Site Information
 

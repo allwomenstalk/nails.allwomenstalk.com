@@ -1,12 +1,12 @@
 ---
-title: "Basketball Nails That'll Get You Pumped for March Madness ..."
-description: "Basketball Texture; Basketballs on Every Nail; Nothing but Net; Bright Orange; Jump Shot"
+title: "Basketball Nails That'll Get You Pumped for March Madness"
+description: "March Madness is the end of basketball season and is a time for all the college teams to compete for the top spot."
 url: "https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Basketball Nails That'll Get You Pumped for March Madness ...
+# Basketball Nails That'll Get You Pumped for March Madness
 
 March Madness is the end of basketball season and is a time for all the college teams to compete for the top spot. If you're a basketball fan and are waiting with bated breath for the festivities to get going, try some basketball nail art. It's perfect now and can carry you through the March basketball season. Have fun!
 
@@ -110,18 +110,18 @@ Which design is your favorite?
 
 ## Related Posts
 
-- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
 - [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
-- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
-- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
 - [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
-- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
 - [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
-- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
 - [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
 - [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
-- [7 Fresh Spring-Inspired Nail Tutorials ...](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
-- [9 Easy Nail Ideas for Spring ...](https://nails.allwomenstalk.com/easy-nail-ideas-for-spring/)
+- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
+- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
+- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
+- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
+- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
+- [7 Fresh Spring-Inspired Nail Tutorials](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
+- [9 Easy Nail Ideas for Spring](https://nails.allwomenstalk.com/easy-nail-ideas-for-spring/)
 
 ## Site Information
 

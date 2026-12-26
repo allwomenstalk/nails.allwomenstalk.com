@@ -1,12 +1,12 @@
 ---
-title: "Fall for New Pure Ice Fall Nail Colors ..."
-description: "Absolutely Mauvelous; Scandal; Teal Appeal; Party Hard"
+title: "Fall for New Pure Ice Fall Nail Colors"
+description: "Summer may not be over just yet, but fall is definitely in the air, so it's time to swap your bright neon nail polishes for muted shades and metallic…"
 url: "https://nails.allwomenstalk.com/fall-for-new-pure-ice-fall-nail-colors/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Fall for New Pure Ice Fall Nail Colors ...
+# Fall for New Pure Ice Fall Nail Colors
 
 Summer may not be over just yet, but fall is definitely in the air, so it's time to swap your bright neon nail polishes for muted shades and metallic hues to create the perfect mani. The pros at Pure Ice have just released their trend-setting fall [nail colors](https://nails.allwomenstalk.com/unique-nail-colors-sure-to-get-attention/), and they'll go great with jeans, sweaters, and booties. Here's a sneak peek of my four faves:
 
@@ -38,18 +38,18 @@ The best part? All Pure Ice nail enamels are free of formaldehyde, toluene and D
 
 ## Related Posts
 
-- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
-- [pinterest halloween gifts](https://nails.allwomenstalk.com/spooky-halloween-nail-ideas-from-pinterest-to-try/)
-- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
-- [nail polish 2014](https://nails.allwomenstalk.com/top-nail-polishes-of/)
-- [disney nail art designs](https://nails.allwomenstalk.com/disney-inspired-nail-designs-that-are-totally-charming/)
-- [Mani Mania: Best Nude Polishes for Fall ...](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
-- [diy nails designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
 - [bunty's jewelers](https://nails.allwomenstalk.com/top-nail-trends-for-fall/)
+- [diy nails designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
+- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
+- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
+- [Mani Mania: Best Nude Polishes for Fall](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
+- [pinterest halloween gifts](https://nails.allwomenstalk.com/spooky-halloween-nail-ideas-from-pinterest-to-try/)
 - [freddy krueger nails](https://nails.allwomenstalk.com/halloween-nail-art-tutorials-you-will-love/)
+- [disney nail art designs](https://nails.allwomenstalk.com/disney-inspired-nail-designs-that-are-totally-charming/)
+- [nail polish 2014](https://nails.allwomenstalk.com/top-nail-polishes-of/)
 - [best nail artists](https://nails.allwomenstalk.com/nail-artists-to-follow-in-instagram/)
-- [8 Totally Chic Nail Colors to Try for Winter ...](https://makeup.allwomenstalk.com/totally-chic-nail-colors-to-try-for-winter/)
-- [9 on-Trend Spring Nail Colors ...](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
+- [8 Totally Chic Nail Colors to Try for Winter](https://makeup.allwomenstalk.com/totally-chic-nail-colors-to-try-for-winter/)
+- [9 on-Trend Spring Nail Colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
 
 ## Site Information
 

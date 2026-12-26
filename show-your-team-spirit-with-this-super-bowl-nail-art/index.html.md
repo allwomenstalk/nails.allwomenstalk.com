@@ -1,12 +1,12 @@
 ---
-title: "Show Your Team Spirit with This Super Bowl Nail Art ..."
-description: "Modify This with Your Teams; Go Tom Brady; Field Goal; Lots of Little Footballs; National Football League"
+title: "Show Your Team Spirit with This Super Bowl Nail Art"
+description: "The big game is upon us and that probably means you're getting into the football spirit."
 url: "https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Show Your Team Spirit with This Super Bowl Nail Art ...
+# Show Your Team Spirit with This Super Bowl Nail Art
 
 The big game is upon us and that probably means you're getting into the football spirit. Even if your team isn't going this year, it's still fun to do some nail art and watch the game. Looking for some ideas? You have come to the right place. Here are some fab football nail art ideas to inspire you. Have fun!
 
@@ -106,18 +106,18 @@ Which one is your favorite? Who are you cheering for this year?
 
 ## Related Posts
 
-- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
-- [fall matte nails](https://nails.allwomenstalk.com/matte-nail-art-inspiration-thatll-make-you-look-elegant/)
-- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
-- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
-- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
-- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
-- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
-- [nails emoji text](https://nails.allwomenstalk.com/pieces-of-emoji-nail-art-for-phone-addicts/)
-- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
 - [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
-- [9 Examples of Pop-Culture Nail Art ...](https://makeup.allwomenstalk.com/examples-of-pop-culture-nail-art/)
-- [Head Back to School with These Wicked DIY Nail Des...](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
+- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
+- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
+- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
+- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
+- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
+- [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
+- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
+- [fall matte nails](https://nails.allwomenstalk.com/matte-nail-art-inspiration-thatll-make-you-look-elegant/)
+- [nails emoji text](https://nails.allwomenstalk.com/pieces-of-emoji-nail-art-for-phone-addicts/)
+- [9 Examples of Pop-Culture Nail Art](https://makeup.allwomenstalk.com/examples-of-pop-culture-nail-art/)
+- [Head Back to School with These Wicked DIY Nail Designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
 
 ## Site Information
 

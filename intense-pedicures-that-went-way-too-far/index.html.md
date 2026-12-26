@@ -1,12 +1,12 @@
 ---
-title: "17 Intense Pedicures That Went Way Too Far ..."
-description: "Shiny Silver Knife-toes; The Sad Reality of the DIY Pinterest Pedicure; Oh, Honey, No; Extreme Pedicure: Weapons Edition; They Almost Touch the Ground"
+title: "17 Intense Pedicures That Went Way Too Far"
+description: "I love getting pedicures. After a long winter, my feet are often in terrible shape."
 url: "https://nails.allwomenstalk.com/intense-pedicures-that-went-way-too-far/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2023-05-24"
 ---
 
-# 17 Intense Pedicures That Went Way Too Far ...
+# 17 Intense Pedicures That Went Way Too Far
 
 I love getting pedicures. After a long winter, my feet are often in terrible shape. I'm all for expressing yourself with your toenails, too – after all, if you're going to spend a bunch of money on new summer shoes, not to mention the luxury of a pedicure itself, you might as well show off your tootsies, right? Right! It's just … given the fact that they're covered in socks and shoes for much of the year, your feet have the potential to embarrass you. Not only is it difficult to DIY some on-point toenail art, there's also a real danger of going way too far. Just … take a look at what I mean.
 
@@ -118,18 +118,18 @@ I can't get over the bubble nails. They look weird enough on fingernails, but th
 
 ## Related Posts
 
-- [fall beach nails](https://nails.allwomenstalk.com/best-nail-colors-for-fall-for-girls-who-love-a-fresh-mani/)
-- [fall colors for nail polish](https://nails.allwomenstalk.com/on-trend-pastel-nail-polishes-for-fall/)
-- [boston marathon nails](https://nails.allwomenstalk.com/breathtaking-nail-ideas-for-girls-who-need-serious-nail-inspo/)
-- [summer fingernail colors](https://nails.allwomenstalk.com/the-best-nail-colours-to-rock-in-summer/)
-- [grey nail color](https://nails.allwomenstalk.com/shades-of-grey-for-the-sexiest-nails-youve-ever-had/)
-- [summer red nails ideas](https://nails.allwomenstalk.com/summertime-nail-reds-for-girls-who-want-to-stand-out/)
 - [beachy colors for nails](https://nails.allwomenstalk.com/nail-colors-for-girls-who-spend-their-summer-at-the-beach/)
-- [nails contour](https://nails.allwomenstalk.com/nail-contouring-is-the-latest-art-you-need-to-learn-asap/)
+- [summer red nails ideas](https://nails.allwomenstalk.com/summertime-nail-reds-for-girls-who-want-to-stand-out/)
+- [summer fingernail colors](https://nails.allwomenstalk.com/the-best-nail-colours-to-rock-in-summer/)
+- [boston marathon nails](https://nails.allwomenstalk.com/breathtaking-nail-ideas-for-girls-who-need-serious-nail-inspo/)
+- [grey nail color](https://nails.allwomenstalk.com/shades-of-grey-for-the-sexiest-nails-youve-ever-had/)
+- [fall colors for nail polish](https://nails.allwomenstalk.com/on-trend-pastel-nail-polishes-for-fall/)
 - [autumn nails](https://nails.allwomenstalk.com/on-point-fall-nail-polish-trends-you-must-see/)
+- [fall beach nails](https://nails.allwomenstalk.com/best-nail-colors-for-fall-for-girls-who-love-a-fresh-mani/)
 - [simple line nail designs](https://nails.allwomenstalk.com/follow-these-ig-accounts-if-you-love-yourself-some-nail-art/)
-- [8 Pretty Holiday Manicure and Pedicure ...](https://allwomenstalk.com/8-pretty-holiday-manicure-and-pedicure/)
-- [7 Fun and Innovative Nail Polishes You'll Want to ...](https://nails.allwomenstalk.com/fun-and-innovative-nail-polishes-youll-want-to-try/)
+- [nails contour](https://nails.allwomenstalk.com/nail-contouring-is-the-latest-art-you-need-to-learn-asap/)
+- [8 Pretty Holiday Manicure and Pedicure](https://allwomenstalk.com/8-pretty-holiday-manicure-and-pedicure/)
+- [7 Fun and Innovative Nail Polishes You'll Want to Try](https://nails.allwomenstalk.com/fun-and-innovative-nail-polishes-youll-want-to-try/)
 
 ## Site Information
 

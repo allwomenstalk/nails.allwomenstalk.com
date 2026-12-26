@@ -1,12 +1,12 @@
 ---
-title: "7 Intricate Nail Designs to Rock at School ..."
-description: "Lightning Bolt Nail Art; Chevron Accent Nail Art; Biker Studded Nail Art; Newspaper Print Nail Art; Aztec Nail Art"
+title: "7 Intricate Nail Designs to Rock at School"
+description: "I've always found detailed and intricate nail designs to be quite interesting. From the bold colors to the carefully dotted lines, nail art has taken off."
 url: "https://nails.allwomenstalk.com/intricate-nail-designs-to-rock-at-school/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Intricate Nail Designs to Rock at School ...
+# 7 Intricate Nail Designs to Rock at School
 
 I've always found detailed and intricate nail designs to be quite interesting. From the bold colors to the carefully dotted lines, nail art has taken off. The best part about this is that it has become easier to perfect the look of a fine manicure without having to spend a lot of money to do so. These intricate nail designs will make you the envy of all your classmates.
 
@@ -42,18 +42,18 @@ All of these nail designs are out of this world! What are your favorite designs 
 
 ## Related Posts
 
+- [unique toe rings](https://jewelry.allwomenstalk.com/playful-toe-rings-that-will-perfect-your-pedicure/)
 - [blue nails with black designs](https://nails.allwomenstalk.com/gorgeous-blue-nail-designs-to-sport-this-season/)
-- [punk rock nail designs](https://nails.allwomenstalk.com/grungy-nail-designs-that-are-too-hot-to-handle/)
+- [zooey dechanel engagement ring](https://nails.allwomenstalk.com/electric-zooey-deschanel-inspired-nail-designs/)
+- [what is the best top coat for acrylic nails](https://nails.allwomenstalk.com/best-top-coats-to-top-off-your-marvelous-mani/)
+- [trendy nail colours](https://nails.allwomenstalk.com/trendy-nail-polish-colors-you-absolutely-must-try-now/)
+- [spring inspired nails](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
 - [edgy rock nails](https://nails.allwomenstalk.com/edgy-manicures-to-rock-on-your-first-date/)
 - [greyish purple nails](https://nails.allwomenstalk.com/nail-color-combinations-that-look-divine/)
 - [fresh nail designs](https://nails.allwomenstalk.com/fresh-nail-tutorials-for-easter/)
-- [unique toe rings](https://jewelry.allwomenstalk.com/playful-toe-rings-that-will-perfect-your-pedicure/)
-- [zooey dechanel engagement ring](https://nails.allwomenstalk.com/electric-zooey-deschanel-inspired-nail-designs/)
-- [trendy nail colours](https://nails.allwomenstalk.com/trendy-nail-polish-colors-you-absolutely-must-try-now/)
-- [what is the best top coat for acrylic nails](https://nails.allwomenstalk.com/best-top-coats-to-top-off-your-marvelous-mani/)
-- [spring inspired nails](https://nails.allwomenstalk.com/fresh-spring-inspired-nail-tutorials/)
-- [7 Best Blogs on Nail Art ...](https://allwomenstalk.com/best-blogs-on-nail-art/)
-- [9 Awesome Nail Art Trends ...](https://makeup.allwomenstalk.com/awesome-nail-art-trends/)
+- [punk rock nail designs](https://nails.allwomenstalk.com/grungy-nail-designs-that-are-too-hot-to-handle/)
+- [7 Best Blogs on Nail Art](https://allwomenstalk.com/best-blogs-on-nail-art/)
+- [9 Awesome Nail Art Trends](https://makeup.allwomenstalk.com/awesome-nail-art-trends/)
 
 ## Site Information
 

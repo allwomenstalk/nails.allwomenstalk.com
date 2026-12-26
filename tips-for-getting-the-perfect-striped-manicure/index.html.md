@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Getting the Perfect Striped Manicure ..."
-description: "Gather Your Tools; Prepare Your Nails; Create Your Base; Apply One Solid Color; Applying the First Stripes"
+title: "7 Tips for Getting the Perfect Striped Manicure"
+description: "I'm in love with the striped manicure. When done right, it looks beautiful and gives your nails a rainbow look."
 url: "https://nails.allwomenstalk.com/tips-for-getting-the-perfect-striped-manicure/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Getting the Perfect Striped Manicure ...
+# 7 Tips for Getting the Perfect Striped Manicure
 
 I'm in love with the striped manicure. When done right, it looks beautiful and gives your nails a rainbow look. You can use any colors you want, but the most common striped manicure uses similar tones, such as different shades of pink, blue or green. If you're like me, it might take several tries to get it right, but once you do, the results are stunning.
 
@@ -42,18 +42,18 @@ I've gathered together quite the collection of nail pens with different sized ti
 
 ## Related Posts
 
-- [7 Ways to Care for Cracked Skin on Your Hands and ...](https://skincare.allwomenstalk.com/ways-to-care-for-cracked-skin-on-your-hands-and-feet/)
-- [do your own manicure](https://nails.allwomenstalk.com/steps-to-do-your-own-manicure/)
-- [7 Things You Need to Know about Gel Manicures ...](https://nails.allwomenstalk.com/things-you-need-to-know-about-gel-manicures/)
-- [Here's How to Keep Your Nails in Perfect Condition...](https://nails.allwomenstalk.com/heres-how-to-keep-your-nails-in-perfect-condition/)
-- [how to whiten nails](https://nails.allwomenstalk.com/whiten-your-discolored-nails-with-these-simple-home-remedies/)
-- [7 Foolproof Tips for Perfect Nail Decals Every Tim...](https://nails.allwomenstalk.com/tips-for-getting-your-nail-decals-just-right/)
-- [No More Cracks: 7 Ways to Prep Your Feet for Sanda...](https://skincare.allwomenstalk.com/no-more-cracks-ways-to-prep-your-feet-for-sandal-season/)
+- [7 Foolproof Tips for Perfect Nail Decals Every Time](https://nails.allwomenstalk.com/tips-for-getting-your-nail-decals-just-right/)
 - [nails art tools](https://nails.allwomenstalk.com/tools-for-nail-art-you-probably-have-lying-around-the-house/)
-- [7 Things Your Fingernails Are Telling You about Yo...](https://health.allwomenstalk.com/things-your-fingernails-are-telling-you-about-your-health/)
-- [DIY Beauty: the Best Ways to Dry Nail Polish Quick...](https://nails.allwomenstalk.com/diy-beauty-the-best-ways-to-dry-nail-polish-quickly/)
-- [7 Tips for Achieving the Perfect at-Home French Ma...](https://beauty.allwomenstalk.com/tips-for-achieving-the-perfect-at-home-french-manicure/)
-- [11 Steps for a Perfect Home Made Manicure ...](https://allwomenstalk.com/manicure-tips/)
+- [do your own manicure](https://nails.allwomenstalk.com/steps-to-do-your-own-manicure/)
+- [7 Ways to Care for Cracked Skin on Your Hands and Feet](https://skincare.allwomenstalk.com/ways-to-care-for-cracked-skin-on-your-hands-and-feet/)
+- [7 Things You Need to Know about Gel Manicures](https://nails.allwomenstalk.com/things-you-need-to-know-about-gel-manicures/)
+- [how to whiten nails](https://nails.allwomenstalk.com/whiten-your-discolored-nails-with-these-simple-home-remedies/)
+- [DIY Beauty: the Best Ways to Dry Nail Polish Quickly](https://nails.allwomenstalk.com/diy-beauty-the-best-ways-to-dry-nail-polish-quickly/)
+- [No More Cracks: 7 Ways to Prep Your Feet for Sandal Season](https://skincare.allwomenstalk.com/no-more-cracks-ways-to-prep-your-feet-for-sandal-season/)
+- [Here's How to Keep Your Nails in Perfect Condition](https://nails.allwomenstalk.com/heres-how-to-keep-your-nails-in-perfect-condition/)
+- [7 Things Your Fingernails Are Telling You about Your Health](https://health.allwomenstalk.com/things-your-fingernails-are-telling-you-about-your-health/)
+- [7 Tips for Achieving the Perfect at-Home French Manicure](https://beauty.allwomenstalk.com/tips-for-achieving-the-perfect-at-home-french-manicure/)
+- [11 Steps for a Perfect Home Made Manicure](https://allwomenstalk.com/manicure-tips/)
 
 ## Site Information
 

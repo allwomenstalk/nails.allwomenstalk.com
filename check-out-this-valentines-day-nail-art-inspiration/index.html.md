@@ -1,12 +1,12 @@
 ---
-title: "Check out This Valentine's Day Nail Art Inspiration ..."
-description: "Ombre; Hearts; Negative Space; Washi Tape Heart; Sexy Scalloped Nails"
+title: "Check out This Valentine's Day Nail Art Inspiration"
+description: "All you need is love... and a little Valentine's Day nail art inspo!"
 url: "https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Check out This Valentine's Day Nail Art Inspiration ...
+# Check out This Valentine's Day Nail Art Inspiration
 
 All you need is love... and a little Valentine's Day nail art inspo! Here's hoping one of these ideas will inspire you to be a little more romantic this Valentine's Day.
 
@@ -147,15 +147,15 @@ Do these in pink and red, maybe with silver or gold, too?
 - [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
 - [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
 - [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
-- [spring bling nail designs](https://nails.allwomenstalk.com/pieces-of-springtime-nail-art-inspiration/)
-- [nails emoji text](https://nails.allwomenstalk.com/pieces-of-emoji-nail-art-for-phone-addicts/)
-- [fall matte nails](https://nails.allwomenstalk.com/matte-nail-art-inspiration-thatll-make-you-look-elegant/)
-- [elegant fingernail designs](https://nails.allwomenstalk.com/an-elegant-nail-design-for-the-fanciest-occasions/)
 - [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
-- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
 - [nab beauty](https://nails.allwomenstalk.com/nails-colors-you-should-nab-for-spring/)
-- [9 Awesome Nail Art Trends ...](https://makeup.allwomenstalk.com/awesome-nail-art-trends/)
-- [7 Flirty and Fun Nail Polishes for Valentine's Day...](https://nails.allwomenstalk.com/flirty-and-fun-nail-polishes-for-valentines-day/)
+- [nordstrom chanel nail polish](https://nails.allwomenstalk.com/look-pretty-in-pale-polish-with-this-easter-nail-art/)
+- [fall matte nails](https://nails.allwomenstalk.com/matte-nail-art-inspiration-thatll-make-you-look-elegant/)
+- [nails emoji text](https://nails.allwomenstalk.com/pieces-of-emoji-nail-art-for-phone-addicts/)
+- [elegant fingernail designs](https://nails.allwomenstalk.com/an-elegant-nail-design-for-the-fanciest-occasions/)
+- [spring bling nail designs](https://nails.allwomenstalk.com/pieces-of-springtime-nail-art-inspiration/)
+- [9 Awesome Nail Art Trends](https://makeup.allwomenstalk.com/awesome-nail-art-trends/)
+- [7 Flirty and Fun Nail Polishes for Valentine's Day](https://nails.allwomenstalk.com/flirty-and-fun-nail-polishes-for-valentines-day/)
 
 ## Site Information
 

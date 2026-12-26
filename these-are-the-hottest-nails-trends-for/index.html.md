@@ -1,12 +1,12 @@
 ---
-title: "These Are the Hottest Nails Trends for 2016 ..."
-description: "Sweater Nail Art; Glass Shard Nails; All the Patterns; The New Frenchie!; Colored Tips"
+title: "These Are the Hottest Nails Trends for 2016"
+description: "Getting my nails done and having them look amazing is one of my favorite things."
 url: "https://nails.allwomenstalk.com/these-are-the-hottest-nails-trends-for/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2016-02-09"
 ---
 
-# These Are the Hottest Nails Trends for 2016 ...
+# These Are the Hottest Nails Trends for 2016
 
 Getting my nails done and having them look amazing is one of my favorite things. I always try to stay on top of the biggest trends out there and girls, you ready for the hottest 2016 nail trends? I am! Let's take a look at what you should tell your nail tech to do next time you are in the chair.
 
@@ -144,18 +144,18 @@ Oh yes, we went there!
 
 ## Related Posts
 
-- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
-- [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
-- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
-- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
-- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
-- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
 - [sharpie on nails](https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/)
-- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
 - [basketball toenails](https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/)
 - [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
-- [7 Hottest Nail Trends for Fall ...](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
-- [9 on-Trend Spring Nail Colors ...](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
+- [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
+- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
+- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
+- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
+- [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
+- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
+- [nail art birds](https://nails.allwomenstalk.com/nail-infographics-thatll-make-you-look-pretty-as-a-picture/)
+- [7 Hottest Nail Trends for Fall](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
+- [9 on-Trend Spring Nail Colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
 
 ## Site Information
 

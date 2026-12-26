@@ -1,12 +1,12 @@
 ---
-title: "Nail Colors to Show off Your Tan ..."
-description: "Pale Pink; Neon Yellow; Bright Purple; Coral Orange; Tiffany Blue"
+title: "Nail Colors to Show off Your Tan"
+description: "When you have a tan, you naturally want to show it off."
 url: "https://nails.allwomenstalk.com/nail-colors-to-show-off-your-tan/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2022-08-12"
 ---
 
-# Nail Colors to Show off Your Tan ...
+# Nail Colors to Show off Your Tan
 
 When you have a tan, you naturally want to show it off. There are loads of things you can do to make your tan stand out, and one of them happens to be the nail color you choose for your fingers and toes. The simple step of painting your nails is such an easy thing to do, but not all colors are going to enhance your lovely glow. Here are the colors you should stock in your bathroom this summer.
 
@@ -56,18 +56,18 @@ Remember that a summer glow should be from a bottle and not the sun or the tanni
 
 ## Related Posts
 
-- [essie blood red nail polish](https://nails.allwomenstalk.com/heres-how-to-nail-the-red-polish-look-for-this-summer/)
-- [billie eilish nails design](https://nails.allwomenstalk.com/awesome-80s-nail-art-that-will-take-you-back-to-another-era/)
-- [nail inspos](https://nails.allwomenstalk.com/check-out-this-new-nail-trend-the-bubble-manicure/)
-- [vacations nails](https://nails.allwomenstalk.com/check-out-this-superb-travel-nail-art-to-do-for-your-vacation/)
-- [cute nail cartoon](https://nails.allwomenstalk.com/really-cool-manga-nails-for-the-comic-book-lover-in-you/)
-- [pedicure style](https://nails.allwomenstalk.com/fun-summer-pedicure-ideas-to-make-your-feet-stand-out/)
-- [nail color summer](https://nails.allwomenstalk.com/matte-nail-polish-colors-to-spring-for-this-summer/)
 - [butter nail polish hen party](https://nails.allwomenstalk.com/you-should-go-nude-in-these-nude-nail-polishes-for-summer/)
+- [pedicure style](https://nails.allwomenstalk.com/fun-summer-pedicure-ideas-to-make-your-feet-stand-out/)
+- [vacations nails](https://nails.allwomenstalk.com/check-out-this-superb-travel-nail-art-to-do-for-your-vacation/)
+- [essie blood red nail polish](https://nails.allwomenstalk.com/heres-how-to-nail-the-red-polish-look-for-this-summer/)
+- [nail color summer](https://nails.allwomenstalk.com/matte-nail-polish-colors-to-spring-for-this-summer/)
 - [violet nails design](https://nails.allwomenstalk.com/metallic-nail-art-ideas-that-will-rock-your-world/)
 - [pretty girls nails](https://nails.allwomenstalk.com/youll-scream-for-these-ice-cream-colored-nails/)
-- [7 Must Have Polish Colors for Summer's Bare Toes ....](https://allwomenstalk.com/must-have-polish-colors-for-summers-bare-toes/)
-- [8 Fun Nail Polish Trends for Summer ...](https://makeup.allwomenstalk.com/fun-nail-polish-trends-for-summer/)
+- [nail inspos](https://nails.allwomenstalk.com/check-out-this-new-nail-trend-the-bubble-manicure/)
+- [cute nail cartoon](https://nails.allwomenstalk.com/really-cool-manga-nails-for-the-comic-book-lover-in-you/)
+- [billie eilish nails design](https://nails.allwomenstalk.com/awesome-80s-nail-art-that-will-take-you-back-to-another-era/)
+- [7 Must Have Polish Colors for Summer's Bare Toes](https://allwomenstalk.com/must-have-polish-colors-for-summers-bare-toes/)
+- [8 Fun Nail Polish Trends for Summer](https://makeup.allwomenstalk.com/fun-nail-polish-trends-for-summer/)
 
 ## Site Information
 

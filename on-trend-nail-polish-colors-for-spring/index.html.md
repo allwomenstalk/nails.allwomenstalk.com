@@ -1,12 +1,12 @@
 ---
-title: "7 on Trend Nail Polish Colors for Spring 2013 ..."
-description: "Pale & Natural; Dark with a Twist; Two Tonal Manis; Nail Art; Metallics"
+title: "7 on Trend Nail Polish Colors for Spring 2013"
+description: "Nail polish colors for spring 2013 sure do look promising! We’ve got clean nudes, feminine pastels and blush colors, sexy metallics and super fun brights."
 url: "https://nails.allwomenstalk.com/on-trend-nail-polish-colors-for-spring/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 on Trend Nail Polish Colors for Spring 2013 ...
+# 7 on Trend Nail Polish Colors for Spring 2013
 
 Nail polish colors for spring 2013 sure do look promising! We’ve got clean nudes, feminine pastels and blush colors, sexy metallics and super fun brights. But that’s not all - there are plenty of other great spring 2013 nail polish trends to consider for your nails! Check them out now to determine which of your nail polish bottles are about to earn their spot under the limelight...
 
@@ -56,18 +56,18 @@ Which spring 2013 nail polish trend are you going to rock first? And what about 
 
 ## Related Posts
 
-- [fun nail](https://nails.allwomenstalk.com/fun-nail-polish-combinations-to-try-this-spring/)
-- [gold holographic nail polish](https://nails.allwomenstalk.com/holographic-nail-colors-you-must-check-out/)
-- [latest toenail colors](https://nails.allwomenstalk.com/best-toe-nail-polish-colors-to-wear-this-spring/)
-- [cute animal nail art designs](https://nails.allwomenstalk.com/cutest-animal-nail-art-tutorials/)
-- [best nail color for everyday](https://nails.allwomenstalk.com/colors-you-need-to-start-a-nail-polish-collection/)
 - [nail art decal](https://nails.allwomenstalk.com/best-nail-art-decals/)
-- [nails inc palace gardens](https://nails.allwomenstalk.com/top-nail-polishes-for-spring/)
+- [cute animal nail art designs](https://nails.allwomenstalk.com/cutest-animal-nail-art-tutorials/)
+- [fun nail](https://nails.allwomenstalk.com/fun-nail-polish-combinations-to-try-this-spring/)
+- [latest toenail colors](https://nails.allwomenstalk.com/best-toe-nail-polish-colors-to-wear-this-spring/)
+- [best nail color for everyday](https://nails.allwomenstalk.com/colors-you-need-to-start-a-nail-polish-collection/)
 - [chanel.nail polish](https://nails.allwomenstalk.com/budget-friendly-dupes-for-the-most-coveted-high-end-nail-polishes/)
-- [leather effect nail polish](https://nails.allwomenstalk.com/top-textured-nail-polishes/)
+- [nails inc palace gardens](https://nails.allwomenstalk.com/top-nail-polishes-for-spring/)
+- [gold holographic nail polish](https://nails.allwomenstalk.com/holographic-nail-colors-you-must-check-out/)
 - [uses of nail polish](https://makeup.allwomenstalk.com/uses-for-nail-polish/)
-- [9 on-Trend Spring Nail Colors ...](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
-- [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
+- [leather effect nail polish](https://nails.allwomenstalk.com/top-textured-nail-polishes/)
+- [9 on-Trend Spring Nail Colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
+- [7 Most Fashionable Nail Polishes of Today](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
 
 ## Site Information
 

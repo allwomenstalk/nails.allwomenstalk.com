@@ -1,12 +1,12 @@
 ---
-title: "Whiten Your Discolored Nails with These Simple Home Remedies ..."
-description: "The Power of Lemons; Use Hydrogen Peroxide; Magical Baking Soda; Ever Thought of Using Orange Peel?; An Unusual Use for Toothpaste"
+title: "Whiten Your Discolored Nails with These Simple Home Remedies"
+description: "Discolored nails aren’t pretty and if you don’t want to have to wear polish every day, you can think about whitening them."
 url: "https://nails.allwomenstalk.com/whiten-your-discolored-nails-with-these-simple-home-remedies/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Whiten Your Discolored Nails with These Simple Home Remedies ...
+# Whiten Your Discolored Nails with These Simple Home Remedies
 
 Discolored nails aren’t pretty and if you don’t want to have to wear polish every day, you can think about whitening them. Then even if all you do is file and buff them to a shine, they’ll still be pretty and will look healthy too. Try these home remedies to whiten your nails:
 
@@ -42,18 +42,18 @@ None of these home remedies to whiten nails work with one application. You need 
 
 ## Related Posts
 
-- [No More Cracks: 7 Ways to Prep Your Feet for Sanda...](https://skincare.allwomenstalk.com/no-more-cracks-ways-to-prep-your-feet-for-sandal-season/)
-- [loreal paris le stylo smoky azure](https://nails.allwomenstalk.com/the-product-thatll-make-painting-your-nails-easier-than-ever/)
-- [Here's How to Keep Your Nails in Perfect Condition...](https://nails.allwomenstalk.com/heres-how-to-keep-your-nails-in-perfect-condition/)
-- [paris riche le stylo silver couture](https://nails.allwomenstalk.com/the-fastest-easiest-way-to-color-your-nails/)
-- [Most Nutritious Foods for Healthy Nails ...](https://nails.allwomenstalk.com/most-nutritious-foods-for-healthy-nails/)
-- [7 Tips for Getting Water Marbled Nail Art Just Rig...](https://nails.allwomenstalk.com/tips-for-getting-water-marbled-nail-art-just-right/)
-- [7 Things Your Fingernails Are Telling You about Yo...](https://health.allwomenstalk.com/things-your-fingernails-are-telling-you-about-your-health/)
-- [DIY Beauty: the Best Ways to Dry Nail Polish Quick...](https://nails.allwomenstalk.com/diy-beauty-the-best-ways-to-dry-nail-polish-quickly/)
+- [DIY Beauty: the Best Ways to Dry Nail Polish Quickly](https://nails.allwomenstalk.com/diy-beauty-the-best-ways-to-dry-nail-polish-quickly/)
+- [No More Cracks: 7 Ways to Prep Your Feet for Sandal Season](https://skincare.allwomenstalk.com/no-more-cracks-ways-to-prep-your-feet-for-sandal-season/)
+- [Here's How to Keep Your Nails in Perfect Condition](https://nails.allwomenstalk.com/heres-how-to-keep-your-nails-in-perfect-condition/)
+- [7 Things Your Fingernails Are Telling You about Your Health](https://health.allwomenstalk.com/things-your-fingernails-are-telling-you-about-your-health/)
+- [7 Tips for Getting Water Marbled Nail Art Just Right](https://nails.allwomenstalk.com/tips-for-getting-water-marbled-nail-art-just-right/)
 - [vitamins for strong nails](https://nails.allwomenstalk.com/take-these-vitamins-and-minerals-for-stronger-nails/)
+- [paris riche le stylo silver couture](https://nails.allwomenstalk.com/the-fastest-easiest-way-to-color-your-nails/)
 - [how to make your manicure last longer](https://nails.allwomenstalk.com/tricks-to-make-your-manicure-last-at-least-a-week/)
-- [5 Simple Tips for Making Your Teeth Whiter ...](https://health.allwomenstalk.com/simple-tips-for-making-your-teeth-whiter/)
-- [7 Remedies for Fragile Fingernails ...](https://allwomenstalk.com/7-remedies-for-fragile-fingernails/)
+- [loreal paris le stylo smoky azure](https://nails.allwomenstalk.com/the-product-thatll-make-painting-your-nails-easier-than-ever/)
+- [Most Nutritious Foods for Healthy Nails](https://nails.allwomenstalk.com/most-nutritious-foods-for-healthy-nails/)
+- [5 Simple Tips for Making Your Teeth Whiter](https://health.allwomenstalk.com/simple-tips-for-making-your-teeth-whiter/)
+- [7 Remedies for Fragile Fingernails](https://allwomenstalk.com/7-remedies-for-fragile-fingernails/)
 
 ## Site Information
 

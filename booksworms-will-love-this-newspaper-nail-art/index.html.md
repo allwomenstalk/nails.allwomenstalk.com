@@ -1,12 +1,12 @@
 ---
-title: "Booksworms Will Love This Newspaper Nail Art ..."
-description: "Some nail art is impossible to recreate. However, this one is easy for beginners! All you need is a newspaper, a base coat of polish, a light grey polish, and…"
+title: "Booksworms Will Love This Newspaper Nail Art"
+description: "Some nail art is impossible to recreate. However, this one is easy for beginners!"
 url: "https://nails.allwomenstalk.com/booksworms-will-love-this-newspaper-nail-art/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-03-17"
 ---
 
-# Booksworms Will Love This Newspaper Nail Art ...
+# Booksworms Will Love This Newspaper Nail Art
 
 Some nail art is impossible to recreate. However, this one is easy for beginners! All you need is a newspaper, a base coat of polish, a light grey polish, and rubbing alcohol.
 
@@ -18,18 +18,18 @@ Are you going to try to create this nail art?
 
 ## Related Posts
 
-- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
 - [nail trends 2016](https://nails.allwomenstalk.com/these-are-the-hottest-nails-trends-for/)
-- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
+- [sharpie on nails](https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/)
+- [basketball toenails](https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/)
+- [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
 - [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
+- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
+- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
 - [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
 - [minimalist disney nails](https://nails.allwomenstalk.com/amazing-pieces-of-minimalist-nail-art/)
-- [basketball toenails](https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/)
-- [sharpie on nails](https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/)
-- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
-- [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
-- [24 Fancy Nail Art Designs That You'll Love Looking...](https://beauty.allwomenstalk.com/fancy-nail-art-designs-that-youll-love-looking-at-all-day-long/)
-- [Head Back to School with These Wicked DIY Nail Des...](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
+- [green themed nails](https://nails.allwomenstalk.com/this-st-paddys-nail-art-will-make-others-green-with-envy/)
+- [24 Fancy Nail Art Designs That You'll Love Looking at All Day Long](https://beauty.allwomenstalk.com/fancy-nail-art-designs-that-youll-love-looking-at-all-day-long/)
+- [Head Back to School with These Wicked DIY Nail Designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
 
 ## Site Information
 

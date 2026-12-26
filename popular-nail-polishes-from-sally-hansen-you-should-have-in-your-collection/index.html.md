@@ -1,12 +1,12 @@
 ---
-title: "7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collection ..."
-description: "Mint Sprint; Slick Slate; Jade Jump; Fuzzy Fantasy; Celeb City"
+title: "7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collection"
+description: "I have a rather large collection of nail polishes from Sally Hansen, as well as various other brands."
 url: "https://nails.allwomenstalk.com/popular-nail-polishes-from-sally-hansen-you-should-have-in-your-collection/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collection ...
+# 7 Popular Nail Polishes from Sally Hansen You Should Have in Your Collection
 
 I have a rather large collection of nail polishes from Sally Hansen, as well as various other brands. I love to settle in with a cup of hot coffee and pop open some nail blogs to read about the latest shades and trends. Once I decide on my polish budget for the month, I’m headed to the drugstore to search for the colors that I’m dying to see up close. I do occasionally treat myself to some pricier polishes that I’ve fallen hard and fast for, but for shades to add to my collection that won’t force me to eat Ramen noodles all month, nail polishes from Sally Hansen are my go to brand.
 
@@ -57,17 +57,17 @@ While I love the look of a glitter top coat, I hate the hassle of removing it. I
 ## Related Posts
 
 - [pastel french tips](https://nails.allwomenstalk.com/fabulous-french-tip-designs/)
-- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
 - [essie terracotta nail polish](https://nails.allwomenstalk.com/show-stopping-shades-of-nail-polish-for-your-next-pedicure/)
 - [color riche le stylo smoky glistening garnet](https://nails.allwomenstalk.com/eclectic-nail-trends-to-try-this-summer/)
 - [pedi colour](https://nails.allwomenstalk.com/magnificent-mani-pedi-color-pairings-to-make-you-smile/)
 - [pure ice nail polish](https://nails.allwomenstalk.com/fall-for-new-pure-ice-fall-nail-colors/)
 - [bunty's jewelers](https://nails.allwomenstalk.com/top-nail-trends-for-fall/)
-- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
-- [Mani Mania: Best Nude Polishes for Fall ...](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
 - [diy nails designs](https://nails.allwomenstalk.com/wicked-diy-nail-designs-for-the-back-to-school-season/)
-- [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
-- [Top 7 Nail Polish Brands ...](https://allwomenstalk.com/top-7-nail-polish-brands/)
+- [gucci red nail polish](https://nails.allwomenstalk.com/mani-mania-heres-guccis-fall-nail-polish-line/)
+- [popular nail colors this fall](https://nails.allwomenstalk.com/crazy-awesome-nail-polish-colors-for-fall/)
+- [Mani Mania: Best Nude Polishes for Fall](https://nails.allwomenstalk.com/mani-mania-best-nude-polishes-for-fall/)
+- [7 Most Fashionable Nail Polishes of Today](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
+- [Top 7 Nail Polish Brands](https://allwomenstalk.com/top-7-nail-polish-brands/)
 
 ## Site Information
 

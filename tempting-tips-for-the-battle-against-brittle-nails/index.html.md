@@ -1,12 +1,12 @@
 ---
-title: "7 Tempting Tips for the Battle against Brittle Nails ..."
-description: "Eat Your Way to Healthier Nails; Have an Olive Oil Soak; Protect Your Hands; Skip the Acetone; Drink Away Brittle Nails"
+title: "7 Tempting Tips for the Battle against Brittle Nails"
+description: "Brittle nails are a big, big problem for me, and I'm sure many of you suffer from this problem as well."
 url: "https://nails.allwomenstalk.com/tempting-tips-for-the-battle-against-brittle-nails/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tempting Tips for the Battle against Brittle Nails ...
+# 7 Tempting Tips for the Battle against Brittle Nails
 
 Brittle nails are a big, big problem for me, and I'm sure many of you suffer from this problem as well. I was a nail biter for most of my childhood and young adulthood, and I was so proud of myself when I finally conquered the bad habit. The problem is that some of my nails are still brittle and prone to breaking, which tempts me to chew on them just to deal with breaks, snags, hangnails, and general unevenness. Currently, three nails on my right hand are absolutely unsightly because of this problem. I don't want to go back to biting my nails, especially since most of them are long, strong, and healthy. Whether you've got a full-out case of brittle nails or an issue with just a few, I think these tips will help all of us.
 
@@ -42,18 +42,18 @@ There's never a better time to start improving the health of your nails. I've al
 
 ## Related Posts
 
-- [7 Health Problems Your Nails May Reveal ...](https://nails.allwomenstalk.com/health-problems-your-nails-may-reveal/)
-- [7 Steps to Healthier Nails for Good ...](https://nails.allwomenstalk.com/steps-to-healthier-nails-for-good/)
-- [7 Foolproof Tips for Perfect Nail Decals Every Tim...](https://nails.allwomenstalk.com/tips-for-getting-your-nail-decals-just-right/)
-- [7 Tips for Getting the Perfect Striped Manicure .....](https://nails.allwomenstalk.com/tips-for-getting-the-perfect-striped-manicure/)
-- [nails art tools](https://nails.allwomenstalk.com/tools-for-nail-art-you-probably-have-lying-around-the-house/)
-- [7 Tips for Keeping Your Nails Healthy, Strong and ...](https://nails.allwomenstalk.com/tips-for-keeping-your-nails-healthy-strong-and-beautiful/)
-- [7 Tips for Toenails That Look and Feel Their Best ...](https://beauty.allwomenstalk.com/tips-for-toenails-that-look-and-feel-their-best/)
-- [7 Steps to Finding the Perfect Nude Nail Polish fo...](https://nails.allwomenstalk.com/steps-to-finding-the-perfect-nude-nail-polish-for-you/)
-- [7 Nail Products That Are Perfect for DIY Manicures...](https://nails.allwomenstalk.com/nail-products-that-are-perfect-for-diy-manicures/)
+- [7 Steps to Healthier Nails for Good](https://nails.allwomenstalk.com/steps-to-healthier-nails-for-good/)
+- [7 Steps to Finding the Perfect Nude Nail Polish for You](https://nails.allwomenstalk.com/steps-to-finding-the-perfect-nude-nail-polish-for-you/)
+- [7 Tips for Keeping Your Nails Healthy, Strong and Beautiful](https://nails.allwomenstalk.com/tips-for-keeping-your-nails-healthy-strong-and-beautiful/)
+- [7 Health Problems Your Nails May Reveal](https://nails.allwomenstalk.com/health-problems-your-nails-may-reveal/)
+- [7 Tips for Toenails That Look and Feel Their Best](https://beauty.allwomenstalk.com/tips-for-toenails-that-look-and-feel-their-best/)
 - [trailer park feet](https://skincare.allwomenstalk.com/top-tips-for-taking-care-of-your-feet/)
-- [7 Tips on Maintaining Good Fingernails ...](https://allwomenstalk.com/7-tips-on-maintaining-good-fingernails/)
-- [7 Tips to Stop Biting Your Nails ...](https://allwomenstalk.com/7-tips-to-stop-biting-your-nails/)
+- [7 Nail Products That Are Perfect for DIY Manicures](https://nails.allwomenstalk.com/nail-products-that-are-perfect-for-diy-manicures/)
+- [7 Tips for Getting the Perfect Striped Manicure](https://nails.allwomenstalk.com/tips-for-getting-the-perfect-striped-manicure/)
+- [7 Foolproof Tips for Perfect Nail Decals Every Time](https://nails.allwomenstalk.com/tips-for-getting-your-nail-decals-just-right/)
+- [nails art tools](https://nails.allwomenstalk.com/tools-for-nail-art-you-probably-have-lying-around-the-house/)
+- [7 Tips on Maintaining Good Fingernails](https://allwomenstalk.com/7-tips-on-maintaining-good-fingernails/)
+- [7 Tips to Stop Biting Your Nails](https://allwomenstalk.com/7-tips-to-stop-biting-your-nails/)
 
 ## Site Information
 

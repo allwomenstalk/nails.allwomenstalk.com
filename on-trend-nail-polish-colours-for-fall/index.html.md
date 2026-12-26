@@ -1,12 +1,12 @@
 ---
-title: "7 on-Trend Nail Polish Colours for Fall 2013 ..."
-description: "Midnight Blue; Ox-Blood; Iridescent; Heavy Metal; Mega Glitter"
+title: "7 on-Trend Nail Polish Colours for Fall 2013"
+description: "It’s always sad to say goodbye to summer but now that fall is here, it's time to update your nail polish colours for fall 2013!"
 url: "https://nails.allwomenstalk.com/on-trend-nail-polish-colours-for-fall/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 on\-Trend Nail Polish Colours for Fall 2013 ...
+# 7 on\-Trend Nail Polish Colours for Fall 2013
 
 It’s always sad to say goodbye to summer but now that fall is here, it's time to update your nail polish colours for fall 2013! Updating my nail polish colours is an easy way that I can stay on trend without breaking my budget. Ranging from dark neutrals and sparkling metallics, to beautiful iridescent colours, nail polish colours for fall 2013 is all about taking a risk and having some fun! So it’s time to shake it up a little, and update your nail colours so that your nails stay on-trend for fall 2013!
 
@@ -56,18 +56,18 @@ Remember, nail polish is a simple and affordable way that you are able to update
 
 ## Related Posts
 
-- [best chip resistant nail polish](https://nails.allwomenstalk.com/great-budget-friendly-european-nail-polish-brands-to-get-acquainted-with/)
-- [magnetic nail polish](https://nails.allwomenstalk.com/unique-nail-colors-sure-to-get-attention/)
-- [white nails with snowman](https://nails.allwomenstalk.com/easy-to-design-holiday-themed-nails/)
-- [fall nail polishes](https://nails.allwomenstalk.com/gorgeous-fall-nail-polishes-to-try-this-year/)
-- [paris le stylo endless pearl](https://nails.allwomenstalk.com/most-creative-celebrity-nail-polish-designs/)
-- [eccentric nails](https://nails.allwomenstalk.com/amazing-nail-artists-to-follow-on-instagram/)
 - [trendy fall nail polish colors](https://nails.allwomenstalk.com/trendy-nail-polish-colors-youll-enjoy-sporting-for-fall/)
+- [fall nail polishes](https://nails.allwomenstalk.com/gorgeous-fall-nail-polishes-to-try-this-year/)
+- [magnetic nail polish](https://nails.allwomenstalk.com/unique-nail-colors-sure-to-get-attention/)
+- [best chip resistant nail polish](https://nails.allwomenstalk.com/great-budget-friendly-european-nail-polish-brands-to-get-acquainted-with/)
+- [paris le stylo endless pearl](https://nails.allwomenstalk.com/most-creative-celebrity-nail-polish-designs/)
+- [white nails with snowman](https://nails.allwomenstalk.com/easy-to-design-holiday-themed-nails/)
+- [eccentric nails](https://nails.allwomenstalk.com/amazing-nail-artists-to-follow-on-instagram/)
 - [cheap nail polishes](https://nails.allwomenstalk.com/cute-and-affordable-nail-polish-options/)
 - [christmas nail polish](https://nails.allwomenstalk.com/best-nail-polish-colours-for-the-holidays-this-year/)
 - [celebrities nail designs](https://nails.allwomenstalk.com/trendsetting-celebrities-who-are-known-for-their-nail-art-obsession/)
-- [9 on-Trend Spring Nail Colors ...](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
-- [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
+- [9 on-Trend Spring Nail Colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
+- [7 Most Fashionable Nail Polishes of Today](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
 
 ## Site Information
 

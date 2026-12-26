@@ -1,12 +1,12 @@
 ---
-title: "7 Hottest Nail Colors for 2013 ..."
-description: "Pale Nails; Metallic Nails; Velvet Nails; Black Nails; Bright Tropical Nails"
+title: "7 Hottest Nail Colors for 2013"
+description: "It's officially a new year, which means a new selection of the hottest nail colors to try out in 2013!"
 url: "https://nails.allwomenstalk.com/hottest-nail-colors-for/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Hottest Nail Colors for 2013 ...
+# 7 Hottest Nail Colors for 2013
 
 It's officially a new year, which means a new selection of the hottest [nail colors](https://nails.allwomenstalk.com/unique-nail-colors-sure-to-get-attention/) to try out in 2013! The new nail colors coming out for 2013 so far are absolutely gorgeous and I personally can't wait to get them all! Just remember that this year, it looks like flashy nail colors are "out" and more subtle shades are "in." To get you started with creating the perfect "nail wardrobe" for the new year, here are 7 of the hottest nail colors for 2013!
 
@@ -57,17 +57,17 @@ Sorry to those of you who enjoy brighter colors on your nails, but at least Dior
 ## Related Posts
 
 - [nail polish maroon colour](https://nails.allwomenstalk.com/nail-polish-colors-to-try-for-winter/)
-- [chanel peridot nail polish](https://nails.allwomenstalk.com/statement-nail-polishes-for-every-collection/)
-- [santa hat nails](https://nails.allwomenstalk.com/dessert-nail-art-tutorials-too-sweet-to-resist/)
 - [famous nail polish brands](https://nails.allwomenstalk.com/nail-polish-brands-i-love/)
-- [valentines day nail colors](https://nails.allwomenstalk.com/flirty-and-fun-nail-polishes-for-valentines-day/)
-- [metallic green nail polish](https://nails.allwomenstalk.com/magical-metallic-nail-polishes/)
 - [nifty nail reviews](https://nails.allwomenstalk.com/nifty-nail-polishes-i-cant-wait-to-wear/)
+- [chanel peridot nail polish](https://nails.allwomenstalk.com/statement-nail-polishes-for-every-collection/)
 - [2013 nail designs](https://nails.allwomenstalk.com/top-nail-design-trends-for/)
-- [nail polish that cracks when it dries](https://nails.allwomenstalk.com/best-crackle-nail-polishes/)
+- [metallic green nail polish](https://nails.allwomenstalk.com/magical-metallic-nail-polishes/)
+- [valentines day nail colors](https://nails.allwomenstalk.com/flirty-and-fun-nail-polishes-for-valentines-day/)
 - [celebrity nail polish](https://nails.allwomenstalk.com/gorgeous-celebrity-nail-polishes-to-try/)
-- [7 Hottest Nail Trends for Fall ...](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
-- [7 Most Fashionable Nail Polishes of Today ...](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
+- [nail polish that cracks when it dries](https://nails.allwomenstalk.com/best-crackle-nail-polishes/)
+- [santa hat nails](https://nails.allwomenstalk.com/dessert-nail-art-tutorials-too-sweet-to-resist/)
+- [7 Hottest Nail Trends for Fall](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
+- [7 Most Fashionable Nail Polishes of Today](https://allwomenstalk.com/7-most-fashionable-nail-polishes-of-today/)
 
 ## Site Information
 

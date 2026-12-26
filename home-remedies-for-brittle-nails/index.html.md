@@ -1,12 +1,12 @@
 ---
-title: "15 Home Remedies for Brittle Nails ..."
-description: "Olive Oil and Lemon Juice Mixture; Tea Tree Oil and Vitamin E; Massage; Sea Salt Treatment; Vitamin E Oil Night Treatment"
+title: "15 Home Remedies for Brittle Nails"
+description: "Remedies for brittle nails do not have to come in pretty-looking bottles or cost a fortune to work wonders!"
 url: "https://nails.allwomenstalk.com/home-remedies-for-brittle-nails/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2024-03-05"
 ---
 
-# 15 Home Remedies for Brittle Nails ...
+# 15 Home Remedies for Brittle Nails
 
 Remedies for brittle nails do not have to come in pretty-looking bottles or cost a fortune to work wonders! We can make them at home, save cash, have some creative fun, and even expect our home remedies for brittle nails to have some lasting results which, unfortunately, can’t be said for some of those popular, well-advertised products. What’s the catch? Well, there is none! Check out these DIY mixtures, go through your kitchen supplies and you’ll realize you have everything needed to make a fantastic home remedy for nails today!
 
@@ -78,18 +78,18 @@ This article was written in collaboration with editor Sabrina Yates.
 
 ## Related Posts
 
-- [how make nail polish last longer](https://nails.allwomenstalk.com/tips-on-how-to-make-nail-polish-stay-on-longer-2/)
-- [how to increase nail strength](https://food.allwomenstalk.com/foods-that-strengthen-your-nails-and-how-to-add-them-to-your-diet/)
+- [what are my fingernails made of](https://nails.allwomenstalk.com/things-you-should-know-about-your-nails/)
 - [how to get nail polish to dry quick](https://nails.allwomenstalk.com/helpful-tips-on-how-to-make-your-nails-dry-faster/)
-- [superdrug nail strengthener](https://nails.allwomenstalk.com/nail-treatment-products-you-must-try-for-nail-and-nail-polish-problems/)
+- [brittle fingernails](https://nails.allwomenstalk.com/helpful-ways-you-can-strengthen-dry-and-brittle-nails/)
+- [how make nail polish last longer](https://nails.allwomenstalk.com/tips-on-how-to-make-nail-polish-stay-on-longer-2/)
+- [finger nail nubs](https://nails.allwomenstalk.com/tips-to-stop-biting-your-nails-before-your-fingers-look-like-nubs/)
 - [how to hold yourself up with your hands](https://nails.allwomenstalk.com/ways-to-pamper-your-hands-and-improve-its-condition/)
+- [superdrug nail strengthener](https://nails.allwomenstalk.com/nail-treatment-products-you-must-try-for-nail-and-nail-polish-problems/)
 - [tricks to stop biting your nails](https://nails.allwomenstalk.com/tips-on-how-to-stop-biting-your-nails/)
 - [winter nail care tips](https://nails.allwomenstalk.com/essential-winter-nail-care-tips-to-know/)
-- [finger nail nubs](https://nails.allwomenstalk.com/tips-to-stop-biting-your-nails-before-your-fingers-look-like-nubs/)
-- [brittle fingernails](https://nails.allwomenstalk.com/helpful-ways-you-can-strengthen-dry-and-brittle-nails/)
-- [what are my fingernails made of](https://nails.allwomenstalk.com/things-you-should-know-about-your-nails/)
-- [7 Tips on Maintaining Good Fingernails ...](https://allwomenstalk.com/7-tips-on-maintaining-good-fingernails/)
-- [7 Tips to Stop Biting Your Nails ...](https://allwomenstalk.com/7-tips-to-stop-biting-your-nails/)
+- [how to increase nail strength](https://food.allwomenstalk.com/foods-that-strengthen-your-nails-and-how-to-add-them-to-your-diet/)
+- [7 Tips on Maintaining Good Fingernails](https://allwomenstalk.com/7-tips-on-maintaining-good-fingernails/)
+- [7 Tips to Stop Biting Your Nails](https://allwomenstalk.com/7-tips-to-stop-biting-your-nails/)
 
 ## Site Information
 

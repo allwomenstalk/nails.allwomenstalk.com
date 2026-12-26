@@ -1,12 +1,12 @@
 ---
-title: "Love or Hate? the Nail Trends That Divided Opinion ..."
-description: "Bubble Nails; Coffin Nails; Half Moon Manicures; 3D Nail Art; White Manicure"
+title: "Love or Hate? the Nail Trends That Divided Opinion"
+description: "Nail trends come and go and sometimes something really cool comes along and other times we are just left scratching our heads."
 url: "https://nails.allwomenstalk.com/love-or-hate-the-nail-trends-of-that-divided-opinion/"
 category: "nails"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Love or Hate? the Nail Trends That Divided Opinion ...
+# Love or Hate? the Nail Trends That Divided Opinion
 
 Nail trends come and go and sometimes something really cool comes along and other times we are just left scratching our heads. This year was no different when it came to nail trends. As someone who posts nail articles regularly, I have had an insider peek at some of the trends, along with your reactions to them (bubble nail art, I'm looking at you). Here are the top nail trends from this year. Do you love them or hate them?
 
@@ -56,18 +56,18 @@ Which of these trends would you be sad to see go? Which ones do you wish never t
 
 ## Related Posts
 
-- [paper nail ideas](https://nails.allwomenstalk.com/booksworms-will-love-this-newspaper-nail-art/)
-- [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
-- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
-- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
-- [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
 - [pink floyd nail designs](https://nails.allwomenstalk.com/youre-going-to-love-this-grunge-nail-art/)
-- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
-- [sharpie on nails](https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/)
+- [paper nail ideas](https://nails.allwomenstalk.com/booksworms-will-love-this-newspaper-nail-art/)
 - [nail trends 2016](https://nails.allwomenstalk.com/these-are-the-hottest-nails-trends-for/)
+- [sharpie on nails](https://nails.allwomenstalk.com/pieces-of-nail-art-you-can-create-with-a-sharpie/)
 - [basketball toenails](https://nails.allwomenstalk.com/basketball-nails-thatll-get-you-pumped-for-march-madness/)
-- [7 Hottest Nail Trends for Fall ...](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
-- [9 on-Trend Spring Nail Colors ...](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
+- [coral ombre nails](https://nails.allwomenstalk.com/ombre-nail-tutorials-thatll-teach-you-how-to-look-your-best/)
+- [green bay packers nail designs](https://nails.allwomenstalk.com/show-your-team-spirit-with-this-super-bowl-nail-art/)
+- [loreal paris la maximalist eyeshadow skirt](https://nails.allwomenstalk.com/furry-nails-are-a-bizarre-new-nail-trend/)
+- [nail style names](https://nails.allwomenstalk.com/check-out-this-valentines-day-nail-art-inspiration/)
+- [3 dimensional nail art](https://nails.allwomenstalk.com/3-d-nail-art-all-of-your-friends-will-flip-over/)
+- [7 Hottest Nail Trends for Fall](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
+- [9 on-Trend Spring Nail Colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
 
 ## Site Information
 
