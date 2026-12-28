@@ -3,7 +3,7 @@ title: "How to Clean underneath Your Nails"
 description: "You wash your hair and your body every single day, but how often do you clean your nails?"
 url: "https://nails.allwomenstalk.com/how-to-clean-underneath-your-nails/"
 category: "nails"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # How to Clean underneath Your Nails
@@ -30,7 +30,8 @@ If you don't have a nail brush, then you should think about buying one. You can 
 
 ## 4. Soak Them in Apple Cider Vinegar
 
-[https://media.giphy.com/media/QaDc2Wn7tfLFu/giphy.gif](https://media.giphy.com/media/QaDc2Wn7tfLFu/giphy.gif)
+![Soak Them in Apple Cider Vinegar](https://media.giphy.com/media/QaDc2Wn7tfLFu/giphy.gif)
+
 If you don't think that water is going to do the trick, you can always try soaking your nails in something else. Plenty of people swear by apple cider vinegar. Place some of it in a container, just deep enough so that you can fully submerge your nails, and leave them in there for five minutes. You can even use that nail brush if you'd like!
 
 ## 5. Moisturize Your Nails
@@ -47,7 +48,8 @@ It'll be easier for you to clean your nails if they aren't all that dirty to beg
 
 ## 7. Soak in Lemon Juice and Baking Soda
 
-[https://media.giphy.com/media/jI3zz5KfaIeXu/giphy.gif](https://media.giphy.com/media/jI3zz5KfaIeXu/giphy.gif)
+![Soak in Lemon Juice and Baking Soda](https://media.giphy.com/media/jI3zz5KfaIeXu/giphy.gif)
+
 If you aren't happy with an apple cider vinegar soak, then there's one last thing you can try. If you have some lemon juice and baking soda, you can mix the two together. After you do that, you can dip your fingers into the mixture and let it work its magic.
 
 Make sure you keep your nails clean, because you never know when your polish will chip and everything will be visible. What other tips do you have for ladies who want to thoroughly clean beneath their nails?
