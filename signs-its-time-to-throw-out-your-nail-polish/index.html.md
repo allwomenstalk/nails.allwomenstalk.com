@@ -3,7 +3,7 @@ title: "Signs It's Time to Throw out Your Nail Polish"
 description: "You can't keep your favorite nail polishes forever. Sometimes, you have to bite the bullet and throw them out."
 url: "https://nails.allwomenstalk.com/signs-its-time-to-throw-out-your-nail-polish/"
 category: "nails"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # Signs It's Time to Throw out Your Nail Polish
@@ -18,7 +18,8 @@ If you shake your nail polish bottle, it should blend together. "Polish should l
 
 ## 2. It's Crumbly
 
-[https://media.giphy.com/media/L82hqpwymi73q/giphy.gif](https://media.giphy.com/media/L82hqpwymi73q/giphy.gif)
+![It's Crumbly](https://media.giphy.com/media/L82hqpwymi73q/giphy.gif)
+
 If you forget to tighten the cap on the bottle, then there might be little flakes of polish on the top of it. When that happens, your nail polish is as good as ruined.
 
 ## 3. The Bottle Won't Open
@@ -35,12 +36,14 @@ If you're never going to wear it, then why are you letting it take up space in y
 
 ## 5. Glitter Polish That's "Globby"
 
-[https://media.giphy.com/media/sgs2osbrwUzAs/giphy.gif](https://media.giphy.com/media/sgs2osbrwUzAs/giphy.gif)
+![Glitter Polish That's "Globby"](https://media.giphy.com/media/sgs2osbrwUzAs/giphy.gif)
+
 If you can't seem to spread the polish across your nails, then it's unusable. That means there's no sense in keeping it around.
 
 ## 6. Too Many Polishes of the Same Shade
 
-[https://media.giphy.com/media/x9Tte3kM2t5Sw/giphy.gif](https://media.giphy.com/media/x9Tte3kM2t5Sw/giphy.gif)
+![Too Many Polishes of the Same Shade](https://media.giphy.com/media/x9Tte3kM2t5Sw/giphy.gif)
+
 You don't need ten bottles of pink nail polish. You're never going to use it all. Get rid of the ones you don't like as much and keep the ones that you prefer.
 
 What color nail polish are you currently wearing?
